@@ -1,8 +1,6 @@
 **[Home](https://github.com/SunilAnandatheertha/PXO/wiki)**
 
 **General info**
-
-* [Repo structure](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Requirements](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Using PXO](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Licensing](https://github.com/SunilAnandatheertha/PXO/wiki)
