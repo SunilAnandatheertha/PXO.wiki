@@ -5,14 +5,15 @@
 * [Using PXO](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Licensing](https://github.com/SunilAnandatheertha/PXO/wiki)
 
-**Structure**
+**PXO structure**
 * [PXO](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Workflow](https://github.com/SunilAnandatheertha/PXO/wiki)
 
 **Reference**
-* [Commands](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Theory](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Test examples](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Command ref](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Theory ref](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [GUI](https://github.com/SunilAnandatheertha/PXO/wiki)
 
 **For developers**
 * [High level](https://github.com/SunilAnandatheertha/PXO/wiki)
