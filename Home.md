@@ -1,3 +1,8 @@
 Welcome to PXO: Poly-XTAL Operations - the open-source, MATLAB codebase for generating, analyzing and exporting complex space partitions such as multi-phase metallic grain structures.
 
 This wiki is the constantly upgrading documentation for users and developers working with (or contributing to) the PXO project. If this is your first time hearing about PXO, I recommend starting with the general information pages provided in the sidebar.
+
+As a head-up, following are the core capabilitites of PXO [@15-01-2021]
+1. Space partitioning
+2. Space partition analysis
+3. Space partition export
