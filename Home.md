@@ -13,3 +13,5 @@ As a head-up, following are the core capabilitites of PXO [@15-01-2021]
 
 ![A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/thumbnail-1.jpg)
 FIGURE 1: A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid
+
+Developed by Sunil Anandatheertha
