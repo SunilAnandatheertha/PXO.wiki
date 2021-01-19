@@ -1,10 +1,6 @@
 Welcome to PXO: Poly-XTAL Operations - the open-source, MATLAB codebase for generating, analyzing and exporting complex space partitions such as multi-phase metallic grain structures.
 
-- <img src="https://latex.codecogs.com/gif.latex?O_t=\text { Onset event at time bin } t " /> 
-
-```math
-SE = \frac{\sigma}{\sqrt{n}}
-```
+- <img src="https://latex.codecogs.com/gif.latex?O_t=\sum\text { Onset event at time bin } t " /> 
 
 This wiki is the constantly upgrading documentation for users and developers working with (or contributing to) the PXO project. If this is your first time hearing about PXO, I recommend starting with the general information pages provided in the sidebar.
 
