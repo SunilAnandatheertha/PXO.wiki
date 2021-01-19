@@ -4,6 +4,9 @@
 * [Requirements](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Using PXO](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Licensing](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Best practices](https://github.com/SunilAnandatheertha/PXO/wiki/Best-practices!)
+* [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
+* [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
 
 **PXO structure**
 * [PXO](https://github.com/SunilAnandatheertha/PXO/wiki)
