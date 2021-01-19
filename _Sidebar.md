@@ -9,8 +9,13 @@
 * [PXO](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Workflow](https://github.com/SunilAnandatheertha/PXO/wiki)
 
+**Theory reference**
+* [Ising model](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Pott's model](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Boundary conditions](https://github.com/SunilAnandatheertha/PXO/wiki)
+
+
 **General reference**
-* [Theory ref](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [GUI](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Class ref](https://github.com/SunilAnandatheertha/PXO/wiki)
