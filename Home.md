@@ -13,7 +13,7 @@ As a head-up, following are the core capabilitites of PXO [@15-01-2021]
 2. Space partition analysis
 3. Space partition export
 
-![A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/thumbnail-1.jpg)
-FIGURE 1: A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid
+![A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Gallery%2002%20-%20Potts%20model%20-%2001.jpg)
+FIGURE 1: A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid [@ repo\wiki images\]
 
 Developed by [Sunil Anandatheertha](https://sunilanandatheertha.github.io/)
