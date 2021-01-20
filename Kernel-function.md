@@ -3,6 +3,7 @@
 # Type
 
 # Example - 01
+This is a bit of an overkill. But it does demonstrate what you can have. 
 Custom kernel weight functions can be incorporated easily into the solver. On a square grid of size (K,L), say the sampled point is (k.l).  In the calculation of Hamiltonian H<sub>kl</sub>, the sampled point is taken as (i,j)=(2,2) having 8 first order nearest neighbours ((1,1) to (3,3), exluding (2,2)), where i,j=1,2,3. Here, a Kernel function is used to introduce anisotropic net non-zero moment into the sampling scheme. The kernel function used to demonstrate the capabilties in this paper is 
 
 <img src="https://latex.codecogs.com/gif.latex?W_{ij}=S_{ij}\left(\frac{K^x_{ij}}{x_{ij}^{m_{ij}}}+\frac{K^y_{ij}}{y_{ij}^{n_{ij}}}\right)^{Q_{ij}}" /> 
