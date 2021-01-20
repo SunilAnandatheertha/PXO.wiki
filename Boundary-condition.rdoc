@@ -1,4 +1,4 @@
-
+= Boundary condition - 01
 
 ![Boundary conditions 01](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Boundary%20condition%20-%2001.jpg)
 Figure-BC-01: Illustration of boundary condition (a) rectangular grid (b) toroidal boundary condition with torsion τ_η=0 and τ_ζ=0 (c) toroidal boundary condition with τ_η=π/2 and τ_ζ=0
