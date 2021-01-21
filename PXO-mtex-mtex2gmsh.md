@@ -1,1 +1,2 @@
-PXO-mtex-mtex2gmsh
+![BRIEF INFO](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/PXO-external/PXO-mtex2gmsh/PXO-m2g-01.jpg)
+FIGURE-PXO-m2g-01.v1.0: a) Grain structure in Poly-XTAL Operations (b) Region inside the grain structure (c and d) Triangular and Quadrilateral mesh for the highlighted region in the grain structure, made using mtex2gmsh routine called from MTEX 5.04 [_@ WIKI IMAGE loc and name_]
