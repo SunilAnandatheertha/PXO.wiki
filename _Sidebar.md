@@ -18,7 +18,7 @@
 * [Ising model](https://github.com/SunilAnandatheertha/PXO/wiki/Ising-model)
 * [Pott's model](https://github.com/SunilAnandatheertha/PXO/wiki/Pott's-model)
 * [Boundary conditions](https://github.com/SunilAnandatheertha/PXO/wiki/Boundary-condition)
-* [Kenerl function](https://github.com/SunilAnandatheertha/PXO/wiki/Kernel-function)
+* [Kernel functions](https://github.com/SunilAnandatheertha/PXO/wiki/Kernel-function)
 * [Algorithms & pseudo codes](https://github.com/SunilAnandatheertha/PXO/wiki/Algorithms-&-pseudo-codes)
 
 **General reference**
