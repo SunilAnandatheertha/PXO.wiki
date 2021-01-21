@@ -16,6 +16,7 @@
 * [Ising model](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Pott's model](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Boundary conditions](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Kenerl function](https://github.com/SunilAnandatheertha/PXO/wiki/Kernel-function)
 
 **General reference**
 * [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki)
