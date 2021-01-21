@@ -1,35 +1,36 @@
 **[Home](https://github.com/SunilAnandatheertha/PXO/wiki)**
 
 **General info**
-* [Requirements](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Using PXO](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Requirements](https://github.com/SunilAnandatheertha/PXO/wiki/Requirements)
+* [Using PXO](https://github.com/SunilAnandatheertha/PXO/wiki/Using-PXO)
 * [Licensing](https://github.com/SunilAnandatheertha/PXO/wiki)
 * [Best practices](https://github.com/SunilAnandatheertha/PXO/wiki/Best-practices!)
 * [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
 * [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
 
-**PXO structure**
-* [PXO](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Workflow](https://github.com/SunilAnandatheertha/PXO/wiki)
+**Structure**
+* [PXO structure](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-structure)
+* [Workflow structure](https://github.com/SunilAnandatheertha/PXO/wiki/Workflow-structure)
 
 **Theory reference**
-* [Ising model](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Pott's model](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Boundary conditions](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Ising model](https://github.com/SunilAnandatheertha/PXO/wiki/Ising-model)
+* [Pott's model](https://github.com/SunilAnandatheertha/PXO/wiki/Pott's-model)
+* [Boundary conditions](https://github.com/SunilAnandatheertha/PXO/wiki/Boundary-condition)
 * [Kenerl function](https://github.com/SunilAnandatheertha/PXO/wiki/Kernel-function)
 
 **General reference**
-* [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
 * [GUI](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Class ref](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Definition ref](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Class ref](https://github.com/SunilAnandatheertha/PXO/wiki/Class-ref)
+* [Definition ref](https://github.com/SunilAnandatheertha/PXO/wiki/Def-ref)
+* [Variable ref](https://github.com/SunilAnandatheertha/PXO/wiki/Variable-ref)
 
 **For developers**
-* [High level](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Low level](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Variable ref](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [High level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-high-level)
+* [Low level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-low-level)
+
 
 **Listing**
-* [Classes](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Definitions](https://github.com/SunilAnandatheertha/PXO/wiki)
-* [Global variables](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [Classes](https://github.com/SunilAnandatheertha/PXO/wiki/Class-listing)
+* [Definitions](https://github.com/SunilAnandatheertha/PXO/wiki/Def-listing)
+* [Global variables](https://github.com/SunilAnandatheertha/PXO/wiki/Global-var.-listing)
