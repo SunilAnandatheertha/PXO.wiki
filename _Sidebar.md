@@ -31,6 +31,7 @@
 **For developers**
 * [High level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-high-level)
 * [Low level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-low-level)
+* [Bugs](https://github.com/SunilAnandatheertha/PXO/wiki/Bug-page)
 
 **Listing**
 * [Classes](https://github.com/SunilAnandatheertha/PXO/wiki/Class-listing)
