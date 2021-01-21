@@ -11,10 +11,15 @@ W<sub>ij</sub> = S<sub>ij</sub> ((k<sub>ij</sub><sup>x</sup>)/(x<sub>ij</sub><su
 
 Table 1: Example definitions of KWF parameters
 
-| S<sub>ij</sub>  | K<sub>ij</sub><sup>x</sub> | K<sub>ij</sub><sup>y</sub> |
+| S<sub>ij</sub>  | K<sub>ij</sub><sup>x</sup> | K<sub>ij</sub><sup>y</sup> |
 | --- | --- | --- |
-| Some data | 
-| data | Some long data here | more data | 
+| sign=ones(3,3) | xconst=ones(3,3) | yconst=ones(3,3) |
+| m<sub>ij</sub>  | n<sub>ij</sub> | Q<sub>ij</sub> |
+| --- | --- | --- |
+| xpower=ones(3,3) | ypower=ones(3,3) | power=ones(3,3) | 
+| --- | --- | --- |
+| L<sub>ij</sub> + aR<sub>(3,3)</sub><sup>`**R**`</sup>| 
+| --- | --- | --- |
 
 S_ij	K_ij^x	K_ij^y
 sign   = [+1 +1 +1;
