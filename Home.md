@@ -4,8 +4,6 @@ Welcome to PXO: Poly-XTAL Operations - the open-source, MATLAB codebase for gene
 
 **NOTE**: If you are logged into GitHub & trying to view this, switch off the dark mode to view equation images clearly.
 
-- <img src="https://latex.codecogs.com/gif.latex?O_t=\sum\text { Onset event at time bin } t " /> 
-
 This wiki is the constantly upgrading documentation for users and developers working with (or contributing to) the PXO project. If this is your first time hearing about PXO, I recommend starting with the general information pages provided in the sidebar.
 
 As a head-up, following are the core capabilitites of PXO [@15-01-2021]
