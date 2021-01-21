@@ -20,4 +20,4 @@ FIGURE-Gal-01: A few temporal snapshots of single phase poly-state spatially gra
 
 
 
-Developed by [Sunil Anandatheertha](https://sunilanandatheertha.github.io/)
+Development and all documentations by: [Sunil Anandatheertha](https://sunilanandatheertha.github.io/)
