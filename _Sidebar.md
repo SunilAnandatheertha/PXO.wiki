@@ -11,7 +11,7 @@
 * [PXO-mtex-mtex2gmsh](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-mtex-mtex2gmsh)
 
 **Structure**
-* [PXO structure](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-structure)
+* [PXO architecture](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-architecture)
 * [Workflow structure](https://github.com/SunilAnandatheertha/PXO/wiki/Workflow-structure)
 
 **Theory reference**
