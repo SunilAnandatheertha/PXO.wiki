@@ -11,11 +11,12 @@ As a head-up, following are the core capabilitites of PXO [@15-01-2021]
 2. Space partition analysis
 3. Space partition export
 
+![A few temporal snapshots of single phase two-state [ising model] spatially gradient partitions on regular 2D square grid](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Gallery/Gallery%2001%20-%20Ising%20model%20-%2001.jpg)
+FIGURE-Gal-02: A few temporal snapshots of single phase two-state spatially gradient partitions on regular 2D square grid [_@ repo\wiki images\Gallery\Gallery 01 - Ising model - 01.jpg_]
+
 ![A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Gallery/Gallery%2002%20-%20Potts%20model%20-%2001.jpg)
 FIGURE-Gal-01: A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid [_@ repo\wiki images\Gallery\Gallery 02 - Potts model - 01.jpg_]
 
-![A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Gallery/Gallery%2001%20-%20Ising%20model%20-%2001.jpg)
-FIGURE-Gal-02: A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid [_@ repo\wiki images\Gallery\Gallery 01 - Ising model - 01.jpg_]
 
 
 
