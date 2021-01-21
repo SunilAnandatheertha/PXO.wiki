@@ -26,3 +26,8 @@ W<sub>ij</sub> = S<sub>ij</sub> ((k<sub>ij</sub><sup>x</sup>)/(x<sub>ij</sub><su
 Together, the Kernel function looks like:
 ![Kernel function viz.](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20function%20-%2002.jpg)
 **FIGURE.KF.01**: Visualization of kernel function parameters over (3,3) sub-lattice for the values in _Table.KF.01_. [@repo/wiki images/Kernel function - 02.jpg]
+
+The parameters shown in Table 1 for the calculation of W ̅_ij is visualized in above _FIGURE.KF.01_. Such visualizations are more useful for cases involving non-local Eulerian distance based Hamiltonian calculation and also when there more than 1 nearest neighbours.
+
+[Kernel function viz. over the entire domain](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20function%20-%2001.jpg)
+**FIGURE.KF.01**: Visualization of kernel function parameters over (m,n) parent-lattice for the values in _Table.KF.01_. [@repo/wiki images/Kernel function - 01.jpg]
