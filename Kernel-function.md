@@ -15,31 +15,13 @@ Table 1: Example definitions of KWF parameters
 | --- | --- | --- |
 | sign=ones(3) | xconst=ones(3) | yconst=ones(3) |
 
-
 | m<sub>ij</sub>  | n<sub>ij</sub> | Q<sub>ij</sub> |
+| --- | --- | --- |
 | xpower=ones(3) | ypower=ones(3) | power=ones(3) | 
+
 | L<sub>ij</sub> + aR<sub>(3,3)</sub><sup>`R`</sup> + bR<sub>(3,3)</sub><sup>`Z`</sup>+c|
+| --- |
 | MultipleOfNorm = ones(3) + 0*rand(3)-0+0*randi(3)|
 
-S_ij	K_ij^x	K_ij^y
-sign   = [+1 +1 +1;
-          +1 +1 +1;
-          +1 +1 +1];	xconst =  [+1 +1 +1;
-           +1 +1 +1;
-           +1 +1 +1];	yconst =  [+1 +1 +1;
-           +1 +1 +1;
-           +1 +1 +1];
-m_ij	n_ij	Q_ij
-xpower = [1 1 1;
-          1 1 1;
-          1 1 1];	ypower = [1 1 1;
-          1 1 1;
-          1 1 1];	power  = [-1 -1 -1;
-          -1 -1 -1;
-          -1 -1 -1];
-L_ij+aR_((3,3))^R+bR_((3,3))^z+c
-MultipleOfNorm = [+1 +1 +1;
-                  +1 +1 +1;
-                  +1 +1 +1] + 0.0*rand(3,3) - 0.0 + 0.0*randi(2,3);
-
-
+Together, the Kernel function looks like:
+![Kernel function viz.](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20function%20-%2002.jpg)
