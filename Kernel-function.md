@@ -9,7 +9,7 @@ The kernel function used to demonstrate the capabilties in this paper is
 
 W<sub>ij</sub> = S<sub>ij</sub> ((k<sub>ij</sub><sup>x</sup>)/(x<sub>ij</sub><sup>mA<sub>ij</sub></sup> )+(K_ij^y)/(y_ij^(n_ij ) ))^(Q_ij )  @ a given i & j, where, the matrices S_ij contains signs, K_ij^x ,K_ij^y and Q_ij  contain constants, and x_ij^(m_ij ) and y_ij^(n_ij ) contain spatial coordinates raised by constants. IN this expression, common subscripts do not imply summation. The calculated weights are unit normalized as W ̅_ij=W_ij/(W_ij^' ), where, W_ij^' is the maximum of |W_ij |. For purposes of introducing flexibility, W_ij^' could be non-homogeneosuly rescaled by R as W ̅_ij=W_ij/(W_ij^' )*R=  W_ij/(W_ij^' )*(L_ij+aR_((3,3))^R+bR_((3,3))^z+c), where, L_ij is a scalin g matrix having real values, a, b and c are real constants and R_((3,3))^R and R_((3,3))^z are 3X3 matrices having random real and integer numbers respectively. It should be noted the sub-scripts i and j used above are not the ones used to represent lattice sites in the Hamiltonian calculation. In MATLAB, they are input in “CODE NAME.m” as below:
 
-Table 1: Example definitions of KWF parameters
+Table.KF.01: Example definitions of KWF parameters
 
 | S<sub>ij</sub>  | K<sub>ij</sub><sup>x</sup> | K<sub>ij</sub><sup>y</sup> |
 | --- | --- | --- |
@@ -25,3 +25,4 @@ Table 1: Example definitions of KWF parameters
 
 Together, the Kernel function looks like:
 ![Kernel function viz.](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20function%20-%2002.jpg)
+FIGURE.KF.01: Visualization of kernel function parameters over (3,3) sub-lattice for the values in Table.KF.01. [@repo/wiki images/Kernel function - 02.jpg]
