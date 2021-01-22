@@ -1,0 +1,1 @@
+Current version of PXO does not support GUI.
