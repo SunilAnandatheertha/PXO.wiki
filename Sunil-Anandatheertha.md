@@ -11,7 +11,7 @@ My overall research activities are focused on the following:
 4. Static and kinematic temporal space partitioning 
 5. Molecular mechanics based finite element analysis of carbon nanotubes and graphenes using custom developed codes and proprietory softwares.
 
-I am also authoring a book on MATLAB and Python.
+I have written a laboratory manual for MATLAB and am currently also investing time authoring a book on MATLAB and Python.
 
 I actively contribute to two open source GitHub software repositories (1) PXO and (2) ABAPYMAT. Both of these are documented with wikis. PXO is short for Poly-Xtal operations and you are in PXO wiki, you are now getting to know it. [ABAPYMAT](https://github.com/SunilAnandatheertha/ABAPYMAT-PXTAL-2D/wiki) is short for ABAQUS-PYTHON-MATLAB. PXO is written primarily in MATLAB to enable the generation, analysis and data export of complex crystalline grain structures presenting spatial gradients of texture information and grain statistics. ABAPYMAT is primarily a collection of Python scripts and MATLAB codes to enable the crystal plasticity based finite element simulation in ABAQUS on complex grain structures, which are parametric by nature.
 
