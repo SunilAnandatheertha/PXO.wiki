@@ -7,13 +7,14 @@
 * [Sponsorship appeal](https://github.com/SunilAnandatheertha/PXO/wiki/Sponsorship-appeal)
 
 **For users**
-* [Best practices](https://github.com/SunilAnandatheertha/PXO/wiki/Best-practices!)
 * [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
+* [Start here](https://github.com/SunilAnandatheertha/PXO/wiki/Start-here)
 * [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
-* [PXO-mtex](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-mtex)
-* [PXO-mtex-mtex2gmsh](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-mtex-mtex2gmsh)
+* [Best practices](https://github.com/SunilAnandatheertha/PXO/wiki/Best-practices!)
 * [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
 * [GUI](https://github.com/SunilAnandatheertha/PXO/wiki/GUI)
+* [PXO-mtex](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-mtex)
+* [PXO-mtex-mtex2gmsh](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-mtex-mtex2gmsh)
 
 **Theory reference**
 * [Ising model](https://github.com/SunilAnandatheertha/PXO/wiki/Ising-model)
