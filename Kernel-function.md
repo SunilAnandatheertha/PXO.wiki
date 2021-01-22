@@ -24,12 +24,12 @@ W<sub>ij</sub> = S<sub>ij</sub> ((k<sub>ij</sub><sup>x</sup>)/(x<sub>ij</sub><su
 | MultipleOfNorm = ones(3) + 0*rand(3)-0+0*randi(3)|
 
 Together, the Kernel function looks like:
-![Kernel function viz.](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20function%20-%2002.jpg)
+![Kernel function viz.](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20functions/Kernel%20function%20-%2002.jpg)
 **FIGURE.KF.01**: Visualization of kernel function parameters over (3,3) sub-lattice for the values in _Table.KF.01_. [@repo/wiki images/Kernel function - 02.jpg]
 
 The parameters shown in Table 1 for the calculation of W ̅_ij is visualized in above _FIGURE.KF.01_. Such visualizations are more useful for cases involving non-local Eulerian distance based Hamiltonian calculation and also when there more than 1 nearest neighbours.
 
-![Kernel function viz. over the entire domain](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20function%20-%2001.jpg)
+![Kernel function viz. over the entire domain](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20functions/Kernel%20function%20-%2001.jpg)
 **FIGURE.KF.02**: Visualization of kernel function parameters over (m,n) parent-lattice for the values in _Table.KF.01_. [@repo/wiki images/Kernel function - 01.jpg]
 
 Grain structure is simulated on a 100*100 rectangular grid with square grid and the 500th and 1000th temporal slices are shown in Figure 6(i & k). Hamiltonian is calculated with using W ̅_ij visualized in Figure 6(a - i) considering 1st nearest neighbour interactions. Using different parameters shown in Table 1 for the calculation of W ̅_ij, different spatial partitioning can be generated with varying levels of symmetries. A few examples of the different parameters are provided in the appendix-C for a 32-state system. Users are urged to explore different generating parameters for W ̅_ij and report any interesting spatial partitioning. The overall asymmetry in  W ̅_ij is represented in the visualization of (∑W) ̅_ij=(∑W ̅_ij)/max⁡(∑W ̅_ij )  in Figure 6(e). 
