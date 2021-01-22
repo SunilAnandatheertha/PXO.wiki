@@ -8,4 +8,4 @@
 
 **External library dependencies**:
 1. If user chooses to take PXO output into further grain structure and texture analysis using MTEX libraries, then the user is required to install mtex-5.03 in MATLAB.
-2. If user further decides to export a complex finite element mesh to ABAQUS after MTEX processing, then the library mtex2gmsh is needed to be installed.
+2. If user further decides to export a complex finite element mesh to ABAQUS after MTEX processing, then the library mtex2gmsh is should be installed on top of mtex. It is the descrition of the user to check compatibility of different versions wirh mtex2gmsh
