@@ -4,6 +4,9 @@
 * [Requirements](https://github.com/SunilAnandatheertha/PXO/wiki/Requirements)
 * [Using PXO](https://github.com/SunilAnandatheertha/PXO/wiki/Using-PXO)
 * [Licensing](https://github.com/SunilAnandatheertha/PXO/wiki/Licensing)
+* [Sponsorship appeal](https://github.com/SunilAnandatheertha/PXO/wiki/Sponsorship-appeal)
+
+**For users**
 * [Best practices](https://github.com/SunilAnandatheertha/PXO/wiki/Best-practices!)
 * [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
 * [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
