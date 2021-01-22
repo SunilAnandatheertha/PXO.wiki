@@ -23,7 +23,7 @@
 
 **General reference**
 * [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
-* [GUI](https://github.com/SunilAnandatheertha/PXO/wiki)
+* [GUI](https://github.com/SunilAnandatheertha/PXO/wiki/GUI)
 * [Class ref](https://github.com/SunilAnandatheertha/PXO/wiki/Class-ref)
 * [Definition ref](https://github.com/SunilAnandatheertha/PXO/wiki/Def-ref)
 * [Variable ref](https://github.com/SunilAnandatheertha/PXO/wiki/Variable-ref)
