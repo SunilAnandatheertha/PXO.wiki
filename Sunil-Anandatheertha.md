@@ -4,7 +4,12 @@ As a PhD scholar, I have contributed to the materials science community through 
 
 I am actively looking for post-doctoral fellowship in computational material science (Cryatl Plasticity FEA, Molecular dynamics, Monte-Carlo simulation, Phase-Field simulation), multi-scale material characterization of metallic structures and residual stress stability. I am keen on implementing Phase-Field simulations to study grain growth in high entropy alloys and additively manufactured titanium alloys; and discerte dilocation dynamics and molecular dynamics as tools to understand the atomistic nature of very high strain rate plastic deformation in aerospace grade metallic structures, where structural integrity is a key factor for safe operatiopn.
 
-My overall research activities are focused on the following (1) Multi-scale effects of plastic deformation on the crystallographic texture and grain structure of aerospace aluminium alloys (2) Effect of texture and grain structure on the mechanical stability of beneficial compressive residual stresses in fatigue loading conditions (3) Simulation of multi-phase grain growth in metallic structures using Monte-Carlo simulations (4) Static and kinematic temporal space partitioning (5) Molecular mechanics based finite element analysis of carbon nanotubes and graphenes using custom developed codes and proprietory softwares.
+My overall research activities are focused on the following:
+1. Multi-scale effects of plastic deformation on the crystallographic texture and grain structure of aerospace aluminium alloys 
+2. Effect of texture and grain structure on the mechanical stability of beneficial compressive residual stresses in fatigue loading conditions 
+3. Simulation of multi-phase grain growth in metallic structures using Monte-Carlo simulations 
+4. Static and kinematic temporal space partitioning 
+5. Molecular mechanics based finite element analysis of carbon nanotubes and graphenes using custom developed codes and proprietory softwares.
 
 I am also authoring a book on MATLAB and Python.
 
