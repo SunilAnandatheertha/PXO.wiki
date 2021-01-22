@@ -12,10 +12,8 @@
 * [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
 * [PXO-mtex](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-mtex)
 * [PXO-mtex-mtex2gmsh](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-mtex-mtex2gmsh)
-
-**Structure**
-* [PXO architecture](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-architecture)
-* [Workflow structure](https://github.com/SunilAnandatheertha/PXO/wiki/Workflow-structure)
+* [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
+* [GUI](https://github.com/SunilAnandatheertha/PXO/wiki/GUI)
 
 **Theory reference**
 * [Ising model](https://github.com/SunilAnandatheertha/PXO/wiki/Ising-model)
@@ -24,17 +22,15 @@
 * [Kernel functions](https://github.com/SunilAnandatheertha/PXO/wiki/Kernel-function)
 * [Algorithms & pseudo codes](https://github.com/SunilAnandatheertha/PXO/wiki/Algorithms-&-pseudo-codes)
 
-**General reference**
-* [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
-* [GUI](https://github.com/SunilAnandatheertha/PXO/wiki/GUI)
-* [Class ref](https://github.com/SunilAnandatheertha/PXO/wiki/Class-ref)
-* [Definition ref](https://github.com/SunilAnandatheertha/PXO/wiki/Def-ref)
-* [Variable ref](https://github.com/SunilAnandatheertha/PXO/wiki/Variable-ref)
-
 **For developers**
 * [High level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-high-level)
 * [Low level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-low-level)
 * [Bugs](https://github.com/SunilAnandatheertha/PXO/wiki/Bug-page)
+* [PXO architecture](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-architecture)
+* [Workflow structure](https://github.com/SunilAnandatheertha/PXO/wiki/Workflow-structure)
+* [Class ref](https://github.com/SunilAnandatheertha/PXO/wiki/Class-ref)
+* [Definition ref](https://github.com/SunilAnandatheertha/PXO/wiki/Def-ref)
+* [Variable ref](https://github.com/SunilAnandatheertha/PXO/wiki/Variable-ref)
 
 **Listing**
 * [Classes](https://github.com/SunilAnandatheertha/PXO/wiki/Class-listing)
