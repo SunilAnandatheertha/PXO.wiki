@@ -1,8 +1,6 @@
-_**Welcome to PXO-wiki**_:--------Wiki for [Poly-XTAL Operations - the open-source, MATLAB codebase for generating, analyzing and exporting complex space partitions such as multi-phase metallic grain structures]
+_**Welcome to PXO-wiki**_ for Poly-XTAL Operations - the open-source, MATLAB codebase for generating, analyzing and exporting complex space partitions such as multi-phase metallic grain structures. This has pages for both users, developers and collaborators.
 
 **Start here**: Read the [motivation](https://github.com/SunilAnandatheertha/PXO/wiki/Motivation) for developing PXO, along with a set of [validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation) results, current [limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations) of PXO, [testCases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases) which you can try out while exploring or trying to use. The codes themselves can be accessed for either download or forking [HERE](https://github.com/SunilAnandatheertha/PXO).
-
-**Sponsorship appeal**: Developing software is a highly skilled task and often requires me to take time off my usual job and my job as a husband, father and son. If you think my software has helped you or would help you in anyway, please do consider sponsoring PXO, so that I can continually develop it. Also, i will dedicate 4 hours of my time every week to tend to sponsor's special requests for features, additional documentations or anything else. Details of sponsors will be put up on the sponsorship page in the wiki if you choose to allow me to make it public. At present, I only have a paypal sponsorship account, but hope to come up with other options too. Thank you for considering to sponsor the development of PXO.
 
 **NOTE**: If you are logged into GitHub & trying to view this, switch off the dark mode to view equation images clearly.
 
@@ -19,7 +17,6 @@ FIGURE-Gal-02: A few temporal snapshots of single phase two-state spatially grad
 ![A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Gallery/Gallery%2002%20-%20Potts%20model%20-%2001.jpg)
 FIGURE-Gal-01: A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid [_@ repo\wiki images\Gallery\Gallery 02 - Potts model - 01.jpg_]
 
-
-
+**Sponsorship appeal**: Developing software is a highly skilled task and often requires me to take time off my usual job and my job as a husband, father and son. If you think my software has helped you or would help you in anyway, please do consider sponsoring PXO, so that I can continually develop it. Also, i will dedicate 4 hours of my time every week to tend to sponsor's special requests for features, additional documentations or anything else. Details of sponsors will be put up on the sponsorship page in the wiki if you choose to allow me to make it public. At present, I only have a paypal sponsorship account, but hope to come up with other options too. Thank you for considering to sponsor the development of PXO.
 
 Development and all documentations by: [Sunil Anandatheertha](https://sunilanandatheertha.github.io/)
