@@ -6,6 +6,7 @@
 * [Licensing](https://github.com/SunilAnandatheertha/PXO/wiki/Licensing)
 * [Sponsorship appeal](https://github.com/SunilAnandatheertha/PXO/wiki/Sponsorship-appeal)
 * [Contributor: SA](https://github.com/SunilAnandatheertha/PXO/wiki/Sunil-Anandatheertha)
+* [Acknowledgements](https://github.com/SunilAnandatheertha/PXO/wiki/Acknowledgements)
 
 **For users**
 * [Start here](https://github.com/SunilAnandatheertha/PXO/wiki/Start-here)
