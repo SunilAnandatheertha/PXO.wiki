@@ -81,14 +81,3 @@
 * `MC_Param.constant_centre  = 2;`
 * `MC_Param.Consider_Energy  = 1;`
 ***
-# KERNEL FUNCTION PARAMETERS
-
-sign				xconst				yconst				power		
-1	1	1		1	1	1		1	1	1		-1	-1	-1
-1	1	1		1	1	1		1	1	1		-1	-1	-1
-1	1	1		1	1	1		1	1	1		-1	-1	-1
-														
-xpower				ypower				MultipleOfNorm						
-1	1	1		1	1	1		1	1	1				
-1	1	1		1	1	1		1	1	1				
-1	1	1		1	1	1		1	1	1				
