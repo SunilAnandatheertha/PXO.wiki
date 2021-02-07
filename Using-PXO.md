@@ -1,4 +1,4 @@
-You may use **PXO** to generate microstructures. 
+You may use **PXO** to generate 2D and 3D grain structures
 
 # If you need 3D microstructure
 While I am working to include a fast codes for 3D grain structure and characterization, you may use the very old version 3D code:
