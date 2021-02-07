@@ -10,6 +10,7 @@
 
 **For users**
 * [Start here](https://github.com/SunilAnandatheertha/PXO/wiki/Start-here)
+* [Video gallery](https://github.com/SunilAnandatheertha/PXO/wiki/Video-gallery)
 * [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
 * [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
 * [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
@@ -35,7 +36,7 @@
 * [Definition ref](https://github.com/SunilAnandatheertha/PXO/wiki/Def-ref)
 * [Variable ref](https://github.com/SunilAnandatheertha/PXO/wiki/Variable-ref)
 
-**Listing**
+**Listings**
 * [Classes](https://github.com/SunilAnandatheertha/PXO/wiki/Class-listing)
 * [Definitions](https://github.com/SunilAnandatheertha/PXO/wiki/Def-listing)
 * [Global variables](https://github.com/SunilAnandatheertha/PXO/wiki/Global-var.-listing)
