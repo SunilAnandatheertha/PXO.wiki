@@ -1,5 +1,8 @@
 # How to use this page
 
+Open Matlab. Unzip the repo folder and set its path as PWD in MATLAB. Open the following files:
+(1) vasudeva2d
+(2) 
 ***
 # Conditions of test case executions
 
