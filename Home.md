@@ -11,7 +11,6 @@ This wiki is the constantly upgrading documentation for users and developers wor
 As a head-up, following are the core capabilitites of PXO [@15-01-2021]
 1. Space partitioning: Grain structure generation
 2. Space partition analysis: Grain structure analysis
-3. Space partition export: Grain structure export to further analysis and simulations such as crystal plasticity based finite element simulation
 
 ![A few temporal snapshots of single phase two-state [ising model] spatially gradient partitions on regular 2D square grid](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Gallery/Gallery%2001%20-%20Ising%20model%20-%2001.jpg)
 FIGURE-Gal-01: A few temporal snapshots of single phase two-state spatially gradient partitions on regular 2D square grid [_@ repo\wiki images\Gallery\Gallery 01 - Ising model - 01.jpg_]
