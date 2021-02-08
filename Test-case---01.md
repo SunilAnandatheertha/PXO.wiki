@@ -10,7 +10,8 @@ For total MCS of 2000, there will be 2000 temporal slices in the history of part
 ***
 
 ![03 and 04](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/3_4.jpg)
-Explanations for this figure
+Function `Characterize_Grain_Structure_2D(..)` is used to identify individual grains and their grain boundaries. Not recommended for large MCS, low Vf and low q, as it can take a long time. Command line snapshot shows the results of characterizartion segregated into states and the grains belonging to that state. Grain area is the sum of areas of all the lattice site making up the grain. On the right, are shown the folders that the function creates upon successful execution
+
 
 ***
 
