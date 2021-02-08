@@ -1,6 +1,6 @@
 
 ![FileFolderStructure](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/FileFolderStructure.jpg)
-Explanations for this figure
+Functions needed to generate the grain structures are perform a basic visualization are in A. rng is initialized to 1 for previously mentioned reasons. To write the results, a few folders are needed and a few may be generated. These are detailed now. B shows the parameters of the simulation written to simparameters folder. Results are written as data files and image files, as shown in C. D shows the details of the plots folder showing further subfolders, the names being self-explanatory. E shows subfolders in datafiles folder. The break up of E into E1 to E4 is indicated. E1 stores coordinate of all lattice sites, E2 stores the indices of the location of various second phase particles, E3 stores the indicies of characterized grain structure and E4 stores the evolving grain structure metadata in the form of state values. 
 
 ***
 
