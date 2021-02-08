@@ -5,7 +5,7 @@ Functions needed to generate the grain structures are perform a basic visualizat
 ***
 
 ![02](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/2.jpg)
-Explanations for this figure
+For total MCS of 2000, there will be 2000 temporal slices in the history of partition evolution, and all of them can be stored in PXO. Here, 4 such slices are written at an interval of 500. Green markers indicate the location of second phase particles which act as spatial partition pins, interpreted as Zener particles pinning the grain boundariues in a poly-crystal. Each partition is a unique grain and its color indicates the state to which the grain belongs to. These can be crystallite orientations also.
 
 ***
 
