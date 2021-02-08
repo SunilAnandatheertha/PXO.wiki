@@ -16,17 +16,19 @@ As a head-up, following are the core capabilitites of PXO [@15-01-2021]
 FIGURE-Gal-02: A few temporal snapshots of single phase poly-state spatially gradient partitions on regular 2D square grid [_@ repo\wiki images\Gallery\Gallery 02 - Potts model - 01.jpg_]
 
 Development and all documentations by: [Sunil Anandatheertha](https://sunilanandatheertha.github.io/)
+
+# SPONSORSHIP APPEAL
 ![Sponsorship appeal](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Misc/markus_spiske_vrbZVyX2k4I_unsplash.jpg)
 
 `I believe knowledge and the ability to solve problems are two tools in need of the right impulse to make things work. They grow from an intense strive to fly higher and dive deeper into the abyss of nature to turn the less known into more known, using the tools that we make in this journey and making them available for the world to use. This is how progress is done in the world and this is how progress will mostly be done for the forseeable future!! - Sunil Anandatheertha`
 
-# Message to my sponsorer
+## Message to my sponsorer
 Hello there.. `_If there are angels looking after open source research development, then it is people and organizations like you, the sponsorers_`. Personally, I am feeling very happy to write this for you. As you might know, developing open source softwares, codes and other resources requires a highly skilled job, is very demanding and often requires me to take time off from an already demanding research and academic work and my job as a husband, father and son. **`Your sponsorship will make a HUGE difference by making it much much more easier and affordable for me to deliver more in the computational tools, better and faster, free to the world, targeted for materials science and engineering, and completely documented`**.
 
-# About me
+## About me
 Hi there, my name is Sunil Anandatheertha, about to submit and defend my PhD thesis in the STEM research field of bridging structural integrity in aerospace structures and fundamental materials science and engineering. I come from Bangalore, India and presently a PhD student at Coventry Unviersity, based at Coventry, UK. I actively seek new knowledge and put in my best efforts to bring it out for the rest of the world. You can connect with me on [LinkedIn](https://www.linkedin.com/in/sunil-anandatheertha/), [GitHub page](https://sunilanandatheertha.github.io/), [YouTube](https://www.youtube.com/channel/UCgyKLL90LDEIuqgHk3wQkIQ). 
 
-# Individual works that you may wish to sponsor
+## Individual works that you may wish to sponsor
 ### **PXO** (Poly-XTAL Operations)
 Should you choose to sponsor PXO, I would like to give you a very quick view of what is it and how your sponsorship will help me in this project. In short, [PXO: Poly-XTAL Operations](https://github.com/SunilAnandatheertha/PXO/wiki) can help computational materials scientists and metallurgists and organizations save months of time, money and computational resources and improve the validity of their simulations. It provides them better microstructure models which are more closer to real life with the sole aim to bring their investigations into structure-property relationships, closer to real life conditions, in a easy, plug & play approach_. These studies may range from understanding how gradient microstructures in a welded steel plate, or a rolled metal sheet may affect the overall structural performance. If you think PXO has alreay helped you or would help you or your organization in anyway, please do consider supporting by sponsoring [PXO](https://github.com/SunilAnandatheertha/PXO/). 
 
@@ -38,7 +40,7 @@ Should you choose to sponsor the writing of an e-book, please read the e-book wi
 1. Computational tools for the PhD students
 2. Engineering mechanics and dynamics 
 
-# The sponsorship will be used to:
+## The sponsorship will be used to:
 come up with new and innovative ways of delivering efficient service to the people in search of the tools to discover new knowledge and to make this world a better place`; by 
 - creating new funcionalities
 - making the software/resource more user-friendly
