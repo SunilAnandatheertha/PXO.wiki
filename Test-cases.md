@@ -10,6 +10,11 @@ Open Matlab. Unzip the repo folder and set its path as PWD in MATLAB. Open the f
 * STEP 4: In the interest of making results reproducible, use `rng(1)` at the beginning of gss2d.m
 * STEP 5: Run commands in the order in the TEST_CASE\test-case-01.pdf
 ***
+# Test cases
+The following test cases are available. (Click on the test case to view its details)
+1. [Test Case 01](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case---01): **Introduction**: This is a very detailed test case. Intention is to highlight the base capabilities of PXO along with extended capabilities. Other test cases are given consisely and accordingly, but, it follows that they too can be elaborated to the same extent as in the present Test Case 01. **Details**: 50x50 lattice with uniform grid, 32 state Potts model, 2000 Monte Carlo iterations, SLSP only, SLSP Volume fraction is 0.01, data write interval = 500 Monte Carlo steps,  Solver algorithm used: 01
+2. Test Case 02
+***
 # **Start here for test cases**
 From **FILE ACCESS**: `gss2d.m --> Build___INPUT_PARAMS___Struct.m`, check the following parameters are set to right values below:
 
