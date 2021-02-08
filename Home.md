@@ -16,7 +16,7 @@ FIGURE-Gal-02: A few temporal snapshots of single phase poly-state spatially gra
 Development and all documentations by: [Sunil Anandatheertha](https://sunilanandatheertha.github.io/)
 
 # SPONSORSHIP APPEAL
-![Sponsorship appeal](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Misc/markus_spiske_vrbZVyX2k4I_unsplash.jpg =250x250)
+![Sponsorship appeal](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Misc/markus_spiske_vrbZVyX2k4I_unsplash.jpg=50x50)
 
 `I believe knowledge and the ability to solve problems are two tools in need of the right impulse to make things work. They grow from an intense strive to fly higher and dive deeper into the abyss of nature to turn the less known into more known, using the tools that we make in this journey and making them available for the world to use. This is how progress is done in the world and this is how progress will mostly be done for the forseeable future!! - Sunil Anandatheertha`
 
