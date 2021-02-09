@@ -66,26 +66,26 @@ Function `POLY_XTAL____MTEX_GS_ANALYSIS()` imports the `CTF_FILE.ctf` file. `POL
 ***
 
 ![14](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/14.jpg)
-Explanations for this figure
+Download gmsh and MTEX2gmsh from the links provided and unpack them both. Install MTEX2GMSH, when asked point to the gmsh executable and continue..
 
 ***
 
 ![15](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/15.jpg)
-Explanations for this figure
+Set some of the MTEX2GMESH properties. 2 gmsh mesh files `default.msh`, `Quad.msh` are made which can be opened in gmsh software and another `small.inp` the input script file of ABAQUS model which can be opened using ABAQUS>File>input>Model>chjooe .inp and open the .inp file
 
 ***
 
 ![16](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/16.jpg)
-Explanations for this figure
+Open the mesh in gmsh executable and the mesh file can be loaded. For some reason, best known to the creators of gmsh and mtex2gmsh, the quad mesh file only loads the grain boundaries with no grain internal meshes, may be there is some other options which should have been followed. If you do know the solution, please provide it in the [discussions-user solutions](https://github.com/SunilAnandatheertha/PXO/discussions/categories/user-solutions) section of the GitHub PXO wiki.
 
 ***
 
 ![17](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/17.jpg)
-Explanations for this figure
+Also output to ABAQUS using MTEX2GMSH. You can open the file in ABAQUS as previously explained. 2nd image shows the various sets created. However, PXO will be upgraded with in-built mesher.
 
 ***
 
 ![summary](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/summary.jpg)
-Explanations for this figure
+In summary, A shows the many temporal slices. In B, we take the slice needed and is shown in C. Texture is mapped to grain structure and exported as .ctf and then .ctf file is imported in MTEX for further analysis. MTEX2GMSH can also be used once the .ctf file is loaded in MTEX, to call GMSH and export the mesh to ABAQUS format and may be formats of other softwares also. This allows you to take forward crystal plasticity based simulations on all temporal slices of the microstructure !!
 
 ***
