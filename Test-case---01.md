@@ -56,12 +56,12 @@ Enter the texture and phase inputs parameters in `Build_PHASE_Struct()`. `Map__T
 ***
 
 ![12](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/12.jpg)
-Explanations for this figure
+Above three function generate CTF_FILE.ctf, an EBSD format output, which can be used in further analysis in other softwares.
 
 ***
 
 ![13](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/13.jpg)
-Explanations for this figure
+Function `POLY_XTAL____MTEX_GS_ANALYSIS()` imports the `CTF_FILE.ctf` file. `POLY_XTAL____MTEX_GS_ANALYSIS()` is scripted to perform basic MTEX calculations like grain calculation, grain boundary calculation and visualization, grain boundary misorientation angle calculation and its visualization, Kernel Average Misorientation, variation of shape factor with aspect ratio. The histogram of Bunge’s Euler angle distributions is plotted in last image for demonstration.
 
 ***
 
