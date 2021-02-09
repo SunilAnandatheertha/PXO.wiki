@@ -22,6 +22,7 @@ The following test cases are available. (Click on the test case to view its deta
 2. Test Case 02
 ***
 # **Start here for test cases**
+NOTE: `Definition` listing is at the end of this page.
 From **FILE ACCESS**: `gss2d.m --> Build___INPUT_PARAMS___Struct.m`, check the following parameters are set to right values below:
 
 `Set the lattice parameters:`
