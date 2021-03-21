@@ -37,11 +37,6 @@ Should you choose to sponsor PXO, I would like to give you a very quick view of 
 ### **ABAPYMAT**
 Should you choose to sponsor ABAPYMAT, I would like to give you a very quick view of what is it and how your sponsorship will help me in this project. In short, [ABAPYMAT: ABAQUS-Python-MATLAB](https://github.com/SunilAnandatheertha/ABAPYMAT/wiki) can help computational materials scientists and metallurgists develop parametric grain structue (checkerboard andVoronoi type), construction of texture model using texture components method and its subsequent calibration and mapping to FE model. . As these are fully parameterised, they offer unique capability for the user to perform parameter wise sensitivity and dependency analysis.
 
-### **Open source computational and theoretical e-book projects**
-Should you choose to sponsor the writing of an e-book, please read the e-book wikis: [here] and [here]. The books are: 
-1. Computational tools for the PhD students
-2. Engineering mechanics and dynamics 
-
 ## The sponsorship will be used to:
 come up with new and innovative ways of delivering efficient service to the people in search of the tools to discover new knowledge and to make this world a better place`; by 
 - creating new funcionalities
