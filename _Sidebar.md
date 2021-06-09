@@ -26,6 +26,7 @@
 * [Boundary conditions](https://github.com/SunilAnandatheertha/PXO/wiki/Boundary-condition)
 * [Kernel functions](https://github.com/SunilAnandatheertha/PXO/wiki/Kernel-function)
 * [Algorithms & pseudo codes](https://github.com/SunilAnandatheertha/PXO/wiki/Algorithms-&-pseudo-codes)
+* [Material defs. and params.](https://github.com/SunilAnandatheertha/PXO/wiki/Material-defs.-and-params)
 
 **For developers**
 * [High level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-high-level)
