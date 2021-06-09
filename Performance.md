@@ -15,6 +15,9 @@
    * ALG 01 is fast in a single MC step but, is slow along overall time domain. NOT ADVISED for large domains.
    * ALG 02 uses “closed state samples” at each lattice site and is slower than ALG 01 in a single MC step. But comparatively, it takes much lesser total simulation time to achieve similar grain structure. ADVISED for all domains small and large.
 
+![Performance 01](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Performance/performance_01.jpg)
+Above figures highlights the comparative performance with respect to computational speed. To get this, PXO is run from start to end of mcsolver over different lattice sizes using ALG1, ALG2 and ALG3 and computer time is noted in seconds. These data can be seen in the above image. In all simulations, a total of 128 states were used, the total volume fraction of particles was kept at 5%, for a 1000 Monte-Carlo steps. The ability of the algorithms are not compared in the above data, only run times are. Simulation temperature is also maintained constant. Results show ALG01 is faster for the same number of Monte-Carlo steps. But from the perspective of capability, as said earlier, AL02 is far faster in achieving particle limited grain growth due to faster rate of reduction of the lattice Hamiltonian.
+
 # “Current performance issues”:
 @09 06 2021, the following performenace issues are opened. With reference to KERNEL__LOOP_MC_2D____ALGORITHM_01 as ALG1, KERNEL__LOOP_MC_2D____ALGORITHM_02 as ALG2 and KERNEL__LOOP_MC_2D____ALGORITHM_03 as ALG3, the following apply to performance aspects of PXO.
 
