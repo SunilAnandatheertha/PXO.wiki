@@ -12,6 +12,7 @@
 * [Start here](https://github.com/SunilAnandatheertha/PXO/wiki/Start-here)
 * [Video gallery](https://github.com/SunilAnandatheertha/PXO/wiki/Video-gallery)
 * [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
+* [Performance](https://github.com/SunilAnandatheertha/PXO/wiki/Performance)
 * [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
 * [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
 * [Best practices](https://github.com/SunilAnandatheertha/PXO/wiki/Best-practices!)
