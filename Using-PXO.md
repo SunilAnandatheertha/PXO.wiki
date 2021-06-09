@@ -1,5 +1,8 @@
 You may use **PXO** to generate 2D and 3D grain structures
 
+# INSTALLATION
+There is no need to install PXO yet, though it is planned as the repo grows. Just make the main PXO dir your wrk dir and you should be fine.
+
 # OLD OLD VERSIONS !!
 
 If for some reason that only you may be knowing, you wish to try out the grand old 2D version, try:
