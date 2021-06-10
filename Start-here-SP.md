@@ -8,9 +8,9 @@ Above figure shows morphology change indicators. Sub-space **ω** partitions spa
 t_i denotes temporal slice, x-y is the real space coordinate system. Here, boundary mobility is contributing to an increase in VOL(ω)/VOL(Ω) and the sub-space is growing temporally. Alternatively, it could also shrink if all **V**.ξn are otherwise. If all **V**.ξn senses are not outward from the sub-space centroid, the sub-space suffers anisotropic changes in morphology.
 
 2. **Sub-space boundary isotropic mobility (ωbi mobility)**
-![Partition-2](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Space%20partitioning/Partition_type_03.jpg)
+![Partition-3](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Space%20partitioning/Partition_type_02.jpg)
 Here, there is no net sub-space centroid mobility. Only grain boundary mobility, characterized by definite motion and fluctuations are present. The characteristic here is the monotonosity in VOL(**ω**)/VOL(**Ω**) over the time interval considered.
 
 3. **Sub-space boundary anisotropic mobility (ωba mobility)**
-![Partition-3](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Space%20partitioning/Partition_type_02.jpg)
+![Partition-2](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Space%20partitioning/Partition_type_03.jpg)
 Here, there is no net sub-space centroid mobility. Only grain boundary mobility, characterized by definite motion and fluctuations are present. VOL(**ω**)/VOL(**Ω**) may increase or decrease depending on senses of **V**.ξn elements, over the time interval considered.
