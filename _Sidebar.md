@@ -8,7 +8,10 @@
 * [Contributor: SA](https://github.com/SunilAnandatheertha/PXO/wiki/Sunil-Anandatheertha)
 * [Acknowledgements](https://github.com/SunilAnandatheertha/PXO/wiki/Acknowledgements)
 
-**For users**
+**Space partitioning users**
+* [Start here](https://github.com/SunilAnandatheertha/PXO/wiki/Start-here-SP)
+
+**Grain structure users**
 * [Start here](https://github.com/SunilAnandatheertha/PXO/wiki/Start-here)
 * [Video gallery](https://github.com/SunilAnandatheertha/PXO/wiki/Video-gallery)
 * [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
