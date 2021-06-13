@@ -13,6 +13,7 @@
 
 **Grain structure users**
 * [Start here](https://github.com/SunilAnandatheertha/PXO/wiki/Start-here)
+* [Image gallery](https://github.com/SunilAnandatheertha/PXO/wiki/Image-gallery)
 * [Video gallery](https://github.com/SunilAnandatheertha/PXO/wiki/Video-gallery)
 * [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
 * [Performance](https://github.com/SunilAnandatheertha/PXO/wiki/Performance)
