@@ -14,3 +14,5 @@
 * DEF **MC_Param.Num_MC_Steps**: _How many Monte-Carlo steps to consider_
 * DEF **MC_Loop.DataOperation.txtwriteint**: _For how many MC time steps, should the data be written to disk?_
 ***
+
+* q = 2.. Want SLSP 1, others 0.. Vf of SLSP = 1.0 %..
