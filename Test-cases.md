@@ -18,8 +18,12 @@ To reproduce the test-cases, run steps detailed in examples, [See here](https://
 ***
 # Test cases
 The following test cases are available. (Click on the test case to view its details)
-1. [Test Case 01](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case---01): **Introduction**: This is a very detailed test case demonstrating all the above 3 jobs. Intention is to highlight the base and extended capabilities of PXO. Other test cases are given consisely and accordingly, but, it follows that they too can be elaborated to the same extent as in the present Test Case 01. **This test case details**: Simulations are perfoemed on a 50 x 50 lattice with uniform grid having no perturbation, 32 states are used, 2000 Monte Carlo iterations, only SLSP with a volume fraction of 0.01 is used, data write interval is set to 500 Monte Carlo steps (MCS) and the solver algorithm used is 01. 
-2. Test Case 02
+1. [Test Case 01](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case---01): **Introduction**: This is a very detailed test case demonstrating all the above 3 jobs. Intention is to highlight the base and extended capabilities of PXO. Other test cases are given consisely and accordingly, but, it follows that they too can be elaborated to the same extent as in the present Test Case 01. **This test case details**: Simulations are perfoemed on a 50 x 50 lattice with uniform grid having no perturbation, 32 states are used, 2000 Monte Carlo iterations, only SLSP with a volume fraction of 0.01 is used, data write interval is set to 500 Monte Carlo steps (MCS) and the solver algorithm used is 01.
+2. [Test Case 02](): **Particle limited grain growth**:  .
+3. [Test Case 03](): **Inclusion of Metropolis transition probability**:  .
+4. [Test Case 04](): **Generating grain morphological anisotropy**:  .
+5. [Test Case 05](): **Controlling spatial distribution of particles**:  .
+
 ***
 # **Start here for test cases**
 NOTE: `Definition` listing is at the end of this page.
