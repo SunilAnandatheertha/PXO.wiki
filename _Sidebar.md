@@ -50,3 +50,5 @@
 * [Classes](https://github.com/SunilAnandatheertha/PXO/wiki/Class-listing)
 * [Definitions](https://github.com/SunilAnandatheertha/PXO/wiki/Def-listing)
 * [Global variables](https://github.com/SunilAnandatheertha/PXO/wiki/Global-var.-listing)
+* [Variable value definitions](https://github.com/SunilAnandatheertha/PXO/wiki/Var.-val.-def.)
+* [Solver algorithms](https://github.com/SunilAnandatheertha/PXO/wiki/Solver-algorithms)
