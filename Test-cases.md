@@ -16,15 +16,6 @@ Open MATLAB (see [requirements](https://github.com/SunilAnandatheertha/PXO/wiki/
 ***
 To reproduce the test-cases, run steps detailed in examples, [See here](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases#test-cases), one at a time, in order.
 ***
-# Test cases
-The following test cases are available. (Click on the test case to view its details)
-1. [Test Case 01](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case---01): **Introduction**: This is a very detailed test case demonstrating all the above 3 jobs. Intention is to highlight the base and extended capabilities of PXO. Other test cases are given consisely and accordingly, but, it follows that they too can be elaborated to the same extent as in the present Test Case 01. **This test case details**: Simulations are perfoemed on a 50 x 50 lattice with uniform grid having no perturbation, 32 states are used, 2000 Monte Carlo iterations, only SLSP with a volume fraction of 0.01 is used, data write interval is set to 500 Monte Carlo steps (MCS) and the solver algorithm used is 01.
-2. [Test Case 02](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--02): **Particle limited grain growth**:  .
-3. [Test Case 03](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--03): **Including Metropolis transition probability**:  .
-4. [Test Case 04](): **Generating grain morphological anisotropy**:  .
-5. [Test Case 05](): **Controlling spatial distribution of particles**:  .
-
-***
 # **Start here for test cases**
 NOTE: `Definition` listing is at the end of this page.
 From **FILE ACCESS**: `gss2d.m --> Build___INPUT_PARAMS___Struct.m`, check the following parameters are set to right values below:
@@ -120,40 +111,16 @@ From **FILE ACCESS**: `gss2d.m --> Build___INPUT_PARAMS___Struct.m`, check the f
 
 > MC_Loop.DataOperation.txtwriteint   = 0.5E3;----_**See definition**_
 
-
+***
+# Test cases
+The following test cases are available. (Click on the test case to view its details)
+1. [Test Case 01](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case---01): **Introduction**: This is a very detailed test case demonstrating all the above 3 jobs. Intention is to highlight the base and extended capabilities of PXO. Other test cases are given consisely and accordingly, but, it follows that they too can be elaborated to the same extent as in the present Test Case 01. **This test case details**: Simulations are perfoemed on a 50 x 50 lattice with uniform grid having no perturbation, 32 states are used, 2000 Monte Carlo iterations, only SLSP with a volume fraction of 0.01 is used, data write interval is set to 500 Monte Carlo steps (MCS) and the solver algorithm used is 01.
+2. [Test Case 02](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--02): **Particle limited grain growth**:  .
+3. [Test Case 03](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--03): **Including Metropolis transition probability**:  .
+4. [Test Case 04](): **Generating grain morphological anisotropy**:  .
+5. [Test Case 05](): **Controlling spatial distribution of particles**:  .
 ***
 
-# **Variable value definitions**
-* DEF **Lattice.q**: _value: 2^n ( for all n in Z+), n=1 simulates ISING model, n > 1, simulates Potts model_
-* DEF **Lattice.zener.slsp.want_slsp**: _1 if we need SLSP, else 0_
-* DEF **Lattice.zener.slsp.Vol_Frac**: _Volume fraction of SLSP in percentage (defined by lattice volume)_
-* DEF **Lattice.zener.slspc.want_slspc**: _1 if we need SLSPC, else 0_
-* DEF **Lattice.zener.slspc.noslspclusters**: _enter number of clusters needed_
-* DEF **Lattice.zener.slspc.islspcvf**: _Volume fraction of individual SLSPC in percentage (defined by cluster volume and not lattice volume)_
-* DEF **Lattice.zener.cnt.want_cnt**: _1 if we need CNTs, else 0_
-* DEF **Lattice.zener.cnt.noofcnt**: _enter number of CNT like fibres needed_
-* DEF **Lattice.zener.cntc.want_CNTC**: _1 if we need CNT cluster, else 0_
-* DEF **MC_Param.delE_calc.discrete**: _enter 1. This means energy min. procedure will be on discrete lattice sites using values on discrete neighbouring lattice sites. Continuous type is a TO DO_
-* DEF **MC_Param.Num_Nearest_Neigh_Level.lattice_square**: _How many nearest neighbours to be considered. =1 is valid. >1 is invalid and is TO DO_
-* DEF **MC_Param.StartFrom_MCStep**: _Which MC step should the simulaation start from. Only used when continuing from an already executed simulation_
-* DEF **MC_Param.Num_MC_Steps**: _How many Monte-Carlo steps to consider_
-* DEF **MC_Loop.DataOperation.txtwriteint**: _For how many MC time steps, should the data be written to disk?_
-***
 # **Variable illustrations**
 
-***
-* q = 2.. Want SLSP 1, others 0.. Vf of SLSP = 1.0 %..
-
-***
-# **KERNEL__LOOP_MC_2D____ALGORITHM_11**
-## MC_Param.WeightMatrixID   = 'symm_01';
-The following options have been made. Custom ones could be generated in "function WeightMatrix = get__weight_matrix(dimensionality, WeightMatrixID)"
-1. symm_00, symm_01, symm_02, symm_03, symm_04, symm_05, symm_06, symm_07
-2. asymm_00_a, asymm_00_b, asymm_01, asymm_02, asymm_03, asymm_04, asymm_05, asymm_06
-
-The following show grain structures in the presence of particles (Vf = 1%) on a 100x100 square lattice excluding Boltzmann probability. "rng(1)" has been used in the beginning. Red colored markers are particles. 
-
-![Welcome to PXO](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20functions/ALG11_KF_Variants_01.jpg)
-
-![Welcome to PXO](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Kernel%20functions/ALG11_KF_Variants_02.jpg)
 ***
