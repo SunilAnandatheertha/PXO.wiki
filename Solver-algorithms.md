@@ -33,8 +33,13 @@
 [Solver algorithm  14]()
 
 [Solver algorithm  15]()
+
 [Solver algorithm  16]()
+
 [Solver algorithm  17]()
+
 [Solver algorithm  18]()
+
 [Solver algorithm  19]()
+
 [Solver algorithm  20]()
