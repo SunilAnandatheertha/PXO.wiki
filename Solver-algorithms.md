@@ -1,16 +1,8 @@
-[Solver algorithm  01]()
+[Solver algorithm  01](), [][][] [Solver algorithm  0101]()
 
-[Solver algorithm  0101]()
+[Solver algorithm  02](), [][][] [Solver algorithm  0201](), [][][] [Solver algorithm  0202]()
 
-[Solver algorithm  02]()
-
-[Solver algorithm  0201]()
-
-[Solver algorithm  0202]()
-
-[Solver algorithm  03]()
-
-[Solver algorithm  0301]()
+[Solver algorithm  03](), [][][] [Solver algorithm  0301]()
 
 [Solver algorithm  04]()
 
