@@ -12,17 +12,32 @@ end
 ***
 [Solver algorithm  01](), [][][] [Solver algorithm  0101]()
 
-`ALG 01` is one of the basic algorithm described in many research papers. Matrix access routes has been optimized for speed. Number of Calculations needed have also been kept at a bare minimum. Performance can be found [here](https://github.com/SunilAnandatheertha/PXO/wiki/Performance). Structure is given below.
+`ALG 01` is one of the basic algorithm described in many research papers. Matrix access routes has been optimized for speed. Number of Calculations needed have also been kept at a bare minimum. Performance can be found [here](https://github.com/SunilAnandatheertha/PXO/wiki/Performance). Structure is below.
 
 ```Matlab
 for ms = start:finalmcs % Number of Monte-Carlo time steps
     for pt = 1:numel(s) % Size of the domain = number of available lattice sites
-         Energy minimization attempt will is here
+         Energy minimization attempt will is here (generate a rand(1) for every lattice site (pt))
          Change site orientation if energy reduces
          Record the state variables
     end
 end
 ```
+`Energy minimization attempt` generates random number and depending on whther reduces energy or not, the orientation at a site is either updated with the new random orientation or the old is retained. In `ALG 01`, this is done for every point seperately.
+
+`ALG 0101` is `ALG 01` with far fewer number of calculations than `ALG 01`. Basic structure is the same. But, instead of generating a random number for every point inside the inner loop, a matrix of random numbers is generated in every time step.
+
+```Matlab
+for ms = start:finalmcs % Number of Monte-Carlo time steps
+    Generate a random orientation matrix for the lattice
+    for pt = 1:numel(s) % Size of the domain = number of available lattice sites
+         Energy minimization attempt will is here (access the previosuly made random matrix at location pt)
+         Change site orientation if energy reduces
+         Record the state variables
+    end
+end
+```
+This allows a speed up of almst 40%. More on performance is [here](https://github.com/SunilAnandatheertha/PXO/wiki/Performance).
 ***
 [Solver algorithm  02](), [][][] [Solver algorithm  0201](), [][][] [Solver algorithm  0202]()
 ***
