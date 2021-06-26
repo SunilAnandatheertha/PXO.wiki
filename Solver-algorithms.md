@@ -10,6 +10,8 @@
 
 [Solver algorithm  03]()
 
+[Solver algorithm  0301]()
+
 [Solver algorithm  04]()
 
 [Solver algorithm  05]()
