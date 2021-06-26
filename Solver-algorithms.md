@@ -19,7 +19,7 @@ for ms = start:finalmcs % Number of Monte-Carlo time steps
     for pt = 1:numel(s) % Size of the domain = number of available lattice sites
          Energy minimization attempt will is here (generate a rand(1) for every lattice site (pt))
          Change site orientation if energy reduces
-         Record the state variables
+         Record the state variables if necessary
     end
 end
 ```
@@ -33,11 +33,11 @@ for ms = start:finalmcs % Number of Monte-Carlo time steps
     for pt = 1:numel(s) % Size of the domain = number of available lattice sites
          Energy minimization attempt will is here (access the previosuly made random matrix at location pt)
          Change site orientation if energy reduces
-         Record the state variables
+         Record the state variables if necessary
     end
 end
 ```
-This allows a speed up of almst 40%. More on performance is [here](https://github.com/SunilAnandatheertha/PXO/wiki/Performance).
+This allows a speed up of almst 40%. More on performance is [here](https://github.com/SunilAnandatheertha/PXO/wiki/Performance). Usually, the 3rd step is commented out to reduce branching and to save time. You may uncomment as and when needed.
 ***
 [Solver algorithm  02](), [][][] [Solver algorithm  0201](), [][][] [Solver algorithm  0202]()
 ***
