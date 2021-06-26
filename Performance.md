@@ -1,6 +1,6 @@
 # Current performance
 ***
-@25-06-2021: By pre-allocatring random flip changes into a matrix, the size of the domain and taking it out of the inner solver sloop, speed up has been achieved. ALG01 has been modified to give ALG0101. Implementation has been made and integrated into PXO. On a 200 x 200 domain with a 1% SLSP volume fraction, ALG01 took 44.24 seconds while ALG0101 took 26.87 seconds, for 1E4 time steps. ALG0101 is by far the fastest.
+@25-06-2021: By pre-allocatring random flip changes into a matrix, the size of the domain and taking it out of the inner solver sloop, speed up has been achieved. ALG01 has been modified to give ALG0101. Implementation has been made and integrated into PXO. On a 200 x 200 domain with a 1% SLSP volume fraction, ALG01 took 44.24 seconds while ALG0101 took 26.87 seconds, for 1E4 time steps. ALG0101 is by far the fastest in PXO.
 
 ***
 @09 06 2021: With reference to KERNEL__LOOP_MC_2D____ALGORITHM_01 as ALG1, KERNEL__LOOP_MC_2D____ALGORITHM_02 as ALG2 and KERNEL__LOOP_MC_2D____ALGORITHM_03 as ALG3, the following apply to performance aspects of PXO.
