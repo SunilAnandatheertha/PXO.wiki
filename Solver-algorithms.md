@@ -43,7 +43,7 @@ This allows a speed up of almst 40%. More on performance is [here](https://githu
 ***
 [Solver algorithm  03](), [][][] [Solver algorithm  0301](), [][][] [Solver algorithm  0302]()
 
-03 considers transit9ion probability. 301 is 102 with transition probability. So this is faster than 3.
+03 considers transition probability. 301 is 102 with transition probability. So this is faster than 3. 302 considers spatial distribution of transition probabilities. Does not work on rejection sampling, and is a bit slow.
 ***
 [Solver algorithm  04]()
 ***
