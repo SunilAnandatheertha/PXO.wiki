@@ -41,7 +41,9 @@ This allows a speed up of almst 40%. More on performance is [here](https://githu
 ***
 [Solver algorithm  02](), [][][] [Solver algorithm  0201](), [][][] [Solver algorithm  0202]()
 ***
-[Solver algorithm  03](), [][][] [Solver algorithm  0301]()
+[Solver algorithm  03](), [][][] [Solver algorithm  0301](), [][][] [Solver algorithm  0302]()
+
+03 considers transit9ion probability. 301 is 102 with transition probability. So this is faster than 3.
 ***
 [Solver algorithm  04]()
 ***
