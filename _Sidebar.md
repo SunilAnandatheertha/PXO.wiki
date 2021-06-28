@@ -36,15 +36,15 @@
 * [Theory bibliography](https://github.com/SunilAnandatheertha/PXO/wiki/Bibliography)
 * [3rd party codes](https://github.com/SunilAnandatheertha/PXO/wiki/3rd-party-codes)
 
-**For developers**
-* [High level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-high-level)
-* [Low level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-low-level)
-* [Bugs](https://github.com/SunilAnandatheertha/PXO/wiki/Bug-page)
-* [PXO architecture](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-architecture)
-* [Workflow structure](https://github.com/SunilAnandatheertha/PXO/wiki/Workflow-structure)
-* [Class ref](https://github.com/SunilAnandatheertha/PXO/wiki/Class-ref)
-* [Definition ref](https://github.com/SunilAnandatheertha/PXO/wiki/Def-ref)
-* [Variable ref](https://github.com/SunilAnandatheertha/PXO/wiki/Variable-ref)
+<!--- **For developers** --->
+<!--- * [High level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-high-level) --->
+<!--- * [Low level](https://github.com/SunilAnandatheertha/PXO/wiki/For-dev.:-low-level) --->
+<!--- * [Bugs](https://github.com/SunilAnandatheertha/PXO/wiki/Bug-page) --->
+<!--- * [PXO architecture](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-architecture) --->
+<!--- * [Workflow structure](https://github.com/SunilAnandatheertha/PXO/wiki/Workflow-structure) --->
+<!--- * [Class ref](https://github.com/SunilAnandatheertha/PXO/wiki/Class-ref) --->
+<!--- * [Definition ref](https://github.com/SunilAnandatheertha/PXO/wiki/Def-ref) --->
+<!--- * [Variable ref](https://github.com/SunilAnandatheertha/PXO/wiki/Variable-ref) --->
 
 **Listings**
 * [Classes](https://github.com/SunilAnandatheertha/PXO/wiki/Class-listing)
