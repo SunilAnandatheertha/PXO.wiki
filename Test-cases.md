@@ -17,7 +17,7 @@ Open MATLAB (see [requirements](https://github.com/SunilAnandatheertha/PXO/wiki/
 ***
 # Test cases
 The following test cases are available. (Click on the test case to view its details)
-1. [Test Case 02](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--02): **Particle limited grain growth**:  .
+1. [Test Case 02](https://github.com/SunilAnandatheertha/PXO/wiki/Basic-01---with-SLSP---1): **Particle limited grain growth - 01**:  .
 2. [Test Case 03](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--03): **Including Metropolis transition probability**:  .
 3. [Test Case 04](): **Generating grain morphological anisotropy**:  .
 4. [Test Case 05](): **Controlling spatial distribution of particles**:  .
