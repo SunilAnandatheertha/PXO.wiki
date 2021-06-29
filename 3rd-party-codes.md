@@ -4,9 +4,9 @@ The following 3rd party codes have been used in some areas of PXO program:
 
 2. MTEX: https://mtex-toolbox.github.io/
 
-3. Jakob Sievers (2021). VoronoiLimit(varargin) (https://www.mathworks.com/matlabcentral/fileexchange/34428-voronoilimit-varargin), MATLAB Central File Exchange. Retrieved June 29, 2021.
+3. Jakob Sievers (2021). VoronoiLimit(varargin) (https://www.mathworks.com/matlabcentral/fileexchange/34428-voronoilimit-varargin), MATLAB Central File Exchange. Retrieved June 29, 2021. `USED TO CLIP VORONOI TESSELLATION`
 
-4. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019. Original code is below:
+4. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019.  `USED TO MAKE TRIANGULAR LATTICE TO GENERATE HEXAGONAL VORONOI TESSELLATION`. Original code is below:
 ```
 clear all; close all; clc;
 %% Triangular grid information
