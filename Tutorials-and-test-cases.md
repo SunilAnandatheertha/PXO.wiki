@@ -16,8 +16,8 @@ Open MATLAB (see [requirements](https://github.com/SunilAnandatheertha/PXO/wiki/
 
 ***
 ## Basic tutorials: Grain structure generation
-1. [Basic tutorial 01](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.01-SLSP.01): **Particle limited grain growth - 01**: .
-2. [Basic tutorial 02](): **Spatial distribution of particles - 01**: .
+1. [Basic tutorial 01](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.01-SLSP.01): **Particle limited grain growth - 01: single lattice site particles**.
+2. [Basic tutorial 02](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.02-SLSP.01): **Spatial distribution of particles - 01**: .
 3. [Test Case 06](https://github.com/SunilAnandatheertha/PXO/wiki/Test-Case---Voronoi-tessellation): **Generate Grain structure from Voronoi tessellation**:  Currently, you can use PXO to make Voronoi tessellation based grain structure over a triangular and random lattice.
 ***
 ## Advanced tutorials: Grain structure generation
