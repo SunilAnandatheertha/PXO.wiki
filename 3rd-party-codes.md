@@ -1,12 +1,10 @@
 ## The following 3rd party codes have been used in some areas of PXO program
 
-1. Grigor Browning (2021). num2clip: copy numerical arrays to clipboard (https://www.mathworks.com/matlabcentral/fileexchange/8472-num2clip-copy-numerical-arrays-to-clipboard), MATLAB Central File Exchange. Retrieved June 17, 2021. {INCLUDED IN PXO DISTRIBUTION}
+1. MTEX: https://mtex-toolbox.github.io/. `USED TO WORK ON TEXTURE AND GRAIN STRUCTURE ANALYSIS`. {MUST BE INSTALLED SEPERATELY, IF NEEDED}
 
-2. MTEX: https://mtex-toolbox.github.io/. `USED TO WORK ON TEXTURE AND GRAIN STRUCTURE ANALYSIS`. {MUST BE INSTALLED SEPERATELY, IF NEEDED}
+2. Jakob Sievers (2021). VoronoiLimit(varargin) (https://www.mathworks.com/matlabcentral/fileexchange/34428-voronoilimit-varargin), MATLAB Central File Exchange. Retrieved June 29, 2021. `USED TO CLIP VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}
 
-3. Jakob Sievers (2021). VoronoiLimit(varargin) (https://www.mathworks.com/matlabcentral/fileexchange/34428-voronoilimit-varargin), MATLAB Central File Exchange. Retrieved June 29, 2021. `USED TO CLIP VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}
-
-4. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019.  `USED TO MAKE TRIANGULAR LATTICE TO GENERATE HEXAGONAL VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}. Original code is below:
+3. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019.  `USED TO MAKE TRIANGULAR LATTICE TO GENERATE HEXAGONAL VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}. Original code is below:
 ```
 clear all; close all; clc;
 %% Triangular grid information
@@ -41,3 +39,5 @@ xlim([-h_dist, x_lim+h_dist]);
 ylim([-v_dist, y_lim+v_dist]);
 ```
 Above has been reproduced to maintain original source. It has been modified accordingly to support PXO.
+
+4. Grigor Browning (2021). num2clip: copy numerical arrays to clipboard (https://www.mathworks.com/matlabcentral/fileexchange/8472-num2clip-copy-numerical-arrays-to-clipboard), MATLAB Central File Exchange. Retrieved June 17, 2021. {INCLUDED IN PXO DISTRIBUTION}
