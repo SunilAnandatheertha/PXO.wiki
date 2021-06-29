@@ -119,6 +119,7 @@ The following test cases are available. (Click on the test case to view its deta
 3. [Test Case 03](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--03): **Including Metropolis transition probability**:  .
 4. [Test Case 04](): **Generating grain morphological anisotropy**:  .
 5. [Test Case 05](): **Controlling spatial distribution of particles**:  .
+6. [Test Case 06](https://github.com/SunilAnandatheertha/PXO/wiki/Test-Case---Voronoi-tessellation): **Generate Grain structure from Voronoi tessellation**:  Currently, you can use PXO to make Voronoi tessellation based grain structure over a triangular and random lattice.
 ***
 
 # **Variable illustrations**
