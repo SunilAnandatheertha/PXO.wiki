@@ -15,20 +15,23 @@ Open MATLAB (see [requirements](https://github.com/SunilAnandatheertha/PXO/wiki/
 * STEP 8: Revert PWD to your work folder having PXO mcodes and continue with `PXO\gss2d.m` !!
 
 ***
-## Basic tutorials
-
-1. [Test Case 01](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.01-SLSP.01): **Particle limited grain growth - 01**: .
-
-2. [Test Case 03](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--03): **Including Metropolis transition probability**:  .
+## Basic tutorials: Grain structure generation
+1. [Basic tutorial 01](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.01-SLSP.01): **Particle limited grain growth - 01**: .
+2. [Basic tutorial 02](): **Spatial distribution of particles - 01**: .
+3. [Test Case 06](https://github.com/SunilAnandatheertha/PXO/wiki/Test-Case---Voronoi-tessellation): **Generate Grain structure from Voronoi tessellation**:  Currently, you can use PXO to make Voronoi tessellation based grain structure over a triangular and random lattice.
 ***
-## Adcanced tutorials
+## Advanced tutorials: Grain structure generation
+1. [Advanced tutorial 01](): **Generating grain morphological anisotropy**:  .
+2. [Advanced tutorial 02](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--03): **Including Metropolis transition probability**:  .
+3. [Advanced tutorial 03](): **Including Metropolis transition probability field**:  .
+4. [Advanced tutorial 04](): **Complex gradient grain structures**:  .
+***
+## Basic tutorials: Spatial partitioning
+1. [Basic tutorial 01](): **Partitioning with zero partition centroidal mobility**
+2. [Basic tutorial 02](): **Gradient partitioning**
+3. [Basic tutorial 03](): **Gradient partitioning**
 
-3. [Test Case 04](): **Generating grain morphological anisotropy**:  .
-
-4. [Test Case 05](): **Controlling spatial distribution of particles**:  .
-
-5. [Test Case 06](https://github.com/SunilAnandatheertha/PXO/wiki/Test-Case---Voronoi-tessellation): **Generate Grain structure from Voronoi tessellation**:  Currently, you can use PXO to make Voronoi tessellation based grain structure over a triangular and random lattice.
-
+## Test cases
 6. [Test Case 01](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-to-MTEX-to-ABAQUS-01): **Introduction**: This is a very detailed test case demonstrating all the above 3 jobs. Intention is to highlight the base and extended capabilities of PXO. Other test cases are given consisely and accordingly, but, it follows that they too can be elaborated to the same extent as in the present Test Case 01. **This test case details**: Simulations are perfoemed on a 50 x 50 lattice with uniform grid having no perturbation, 32 states are used, 2000 Monte Carlo iterations, only SLSP with a volume fraction of 0.01 is used, data write interval is set to 500 Monte Carlo steps (MCS) and the solver algorithm used is 01.
 
 ***
