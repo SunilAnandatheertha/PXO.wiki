@@ -19,7 +19,7 @@
 * [Limitations](https://github.com/SunilAnandatheertha/PXO/wiki/Limitations)
 * [Performance](https://github.com/SunilAnandatheertha/PXO/wiki/Performance)
 * [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
-* [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
+* [Tutorials & test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Tutorials-and-test-cases)
 * [Voronoi Tessellation](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation)
 * [Best practices](https://github.com/SunilAnandatheertha/PXO/wiki/Best-practices!)
 * [GUI](https://github.com/SunilAnandatheertha/PXO/wiki/GUI)
