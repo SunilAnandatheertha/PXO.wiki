@@ -3,3 +3,41 @@ The following 3rd party codes have been used in some areas of PXO program:
 1. Grigor Browning (2021). num2clip: copy numerical arrays to clipboard (https://www.mathworks.com/matlabcentral/fileexchange/8472-num2clip-copy-numerical-arrays-to-clipboard), MATLAB Central File Exchange. Retrieved June 17, 2021. {INCLUDED IN PXO DISTRIBUTION}
 
 2. MTEX: https://mtex-toolbox.github.io/
+
+3. Jakob Sievers (2021). VoronoiLimit(varargin) (https://www.mathworks.com/matlabcentral/fileexchange/34428-voronoilimit-varargin), MATLAB Central File Exchange. Retrieved June 29, 2021.
+
+4. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019. Original code is below:
+```
+clear all; close all; clc;
+%% Triangular grid information
+h_dist = 5; % Horizontal distance
+v_dist = sqrt(h_dist^2-(h_dist/2)^2); % Vertical distance
+%% Region size
+x_lim = 100;
+y_lim = 100;
+%% Generate grid
+trigrid = [];
+y_current = 0;
+xx = 0;
+displacement = 0;
+while y_current < y_lim
+    if displacement == 0
+        xx = [0:h_dist:x_lim]';
+        yy = ones(length(xx), 1)*y_current;
+        displacement = 1;
+    else
+        xx = [h_dist/2:h_dist:x_lim]';
+        yy = ones(length(xx), 1)*y_current;
+        displacement = 0;
+    end
+    trigrid = [trigrid; [xx,yy]];
+    y_current = y_current + v_dist;
+end
+%% Plot
+figure()
+plot(trigrid(:,1), trigrid(:,2), 'o', 'markersize', 2);
+grid on;
+xlim([-h_dist, x_lim+h_dist]);
+ylim([-v_dist, y_lim+v_dist]);
+```
+Above has been reproduced to maintain original source. It has been modified accordingly to support PXO.
