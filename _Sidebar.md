@@ -20,6 +20,7 @@
 * [Performance](https://github.com/SunilAnandatheertha/PXO/wiki/Performance)
 * [Validation](https://github.com/SunilAnandatheertha/PXO/wiki/Validation)
 * [Test cases](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases)
+* [Voronoi Tessellation](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation)
 * [Best practices](https://github.com/SunilAnandatheertha/PXO/wiki/Best-practices!)
 * [GUI](https://github.com/SunilAnandatheertha/PXO/wiki/GUI)
 * [PXO-mtex](https://github.com/SunilAnandatheertha/PXO/wiki/PXO-mtex)
