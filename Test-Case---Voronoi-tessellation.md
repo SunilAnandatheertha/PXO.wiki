@@ -21,6 +21,19 @@ origshifty = +0.0;
 ```
 to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#random-grains)
 
+* Voronoi tessellation over a rectangular lattice: Rectangular grains
+1. STEP 1: `open voronoigrainstructure_new.m`
+2. STEP 2: Set `type = 'rect;'
+3. STEP 3: Set the following:
+```
+startx  = 0;
+starty  = 0;
+lengthx = 5;
+widthy  = 5;
+incr_i = 0.5;
+incr_j = 0.5;
+```
+
 * Voronoi tessellation over a triangular lattice: Hexagonal grains
 1. STEP 1: `open voronoigrainstructure_new.m`
 2. STEP 2: Set `type = 'hex;'
