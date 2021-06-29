@@ -13,9 +13,6 @@ Open MATLAB (see [requirements](https://github.com/SunilAnandatheertha/PXO/wiki/
 * STEP 6: If GMSH is not installed, get it from here: http://gmsh.info/ and Unpack it
 * STEP 7: If MTEX2GMSH is not installed, get it from here: https://doriandepriester.github.io/MTEX2Gmsh/ and Unpack it to mtex2gmsh folder. Change MATLAB pwd to this and install it using `Install_MTEX2Gmsh` command. Point when asked for GMSH to `gmsh.exe` file and continue. This will get you both gmsh and mtex2gmsh.
 * STEP 8: Revert PWD to your work folder having PXO mcodes and continue with `PXO\gss2d.m` !!
-***
-To reproduce the test-cases, run steps detailed in examples, [See here](https://github.com/SunilAnandatheertha/PXO/wiki/Test-cases#test-cases), one at a time, in order.
-***
 
 ***
 # Test cases
