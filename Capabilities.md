@@ -2,11 +2,11 @@
 ### Grain growth simulation
 1. Verify Zener equation
 2. study the effect of particle distributions
-3. particle morphologies
-4. temperature distribution
-5. boundary conditions (being worked on)
-6. domain shape (currently rectangle and square only. Others are being worked on)
-7. sampling anisotropies
+3. study the effect of particle morphologies
+4. study the effect of temperature distribution
+5. study the effect of boundary conditions (being worked on)
+6. study the effect of domain shape (currently rectangle and square only. Others are being worked on)
+7. study the effect of sampling anisotropies
 8. cryst. miso. based GS evolution (being worked on)
 9. Growth of equivalent Voronoi tessellations
 
@@ -18,16 +18,15 @@
 5. gradient GS
 6. grains with smooth GB
 7. grains with tortuous GB
-8. gradient grain structures
-9. Independent Voronoi tessellated (VT) GS with hexagonal grains
-10. Independent VT GS with randomnly shpaed grains
-11. MC derived equivalent VT GS
+8. Independent Voronoi tessellated (VT) GS with hexagonal grains
+9. Independent VT GS with randomnly shpaed grains
+10. MC derived equivalent VT GS
 
 ***
 
 # Analysis of 2-dimensional grain structure
 ### Using mtex
-1. All grain structure analysis capabilities of mtex.
+1. All grain structure analysis capabilities of mtex could be expolited.
 
 ### Using PXO
 1. Rapid estimation of intercept grain sizes
