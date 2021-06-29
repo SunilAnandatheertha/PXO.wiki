@@ -23,7 +23,7 @@ to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Vo
 
 * Voronoi tessellation over a triangular lattice: Hexagonal grains
 1. STEP 1: `open voronoigrainstructure_new.m`
-2. STEP 2: Set `type = 'random';` under `case random`
+2. STEP 2: Set `type = 'hex;'
 3. STEP 3: Set the following:
 ```
 x_lim = 5;
