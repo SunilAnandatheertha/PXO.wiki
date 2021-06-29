@@ -1,17 +1,44 @@
-# Generating 2-dimensional grain structure
+# Generating 2-dimensional grains
+### Grain growth simulation
+1. Verify Zener equation
+2. study the effect of particle distributions
+3. particle morphologies
+4. temperature distribution
+5. boundary conditions (being worked on)
+6. domain shape (currently rectangle and square only. Others are being worked on)
+7. sampling anisotropies
+8. cryst. miso. based GS evolution (being worked on)
+9. Growth of equivalent Voronoi tessellations
+
+### Grain structure morphology development
+1. Ising type GS
+2. equi-axed GS
+3. extruded type GS
+4. rolled type GS
+5. gradient GS
+6. grains with smooth GB
+7. grains with tortuous GB
+8. gradient grain structures
+9. Independent Voronoi tessellated (VT) GS with hexagonal grains
+10. Independent VT GS with randomnly shpaed grains
+11. MC derived equivalent VT GS
 
 ***
 
 # Analysis of 2-dimensional grain structure
 ### Using mtex
-### Using PXO
+1. All grain structure analysis capabilities of mtex.
 
+### Using PXO
+1. Rapid estimation of intercept grain sizes
+2. Frontal algorithm based grain area identification and grain structure segmentation into grains
+3. Orientation based grain size statistics
 ***
 
 # Grain structure export format
 1. .CTF format: Up and running for 2 phases.
 2. .JSON format: Being worked on.
-
+3. .INP format: Voronoi tessellation based GS: PXO-matlab to PXO-python to ABAQUS to .INP file
 ***
 
 # Texture/orientation mapping to grain structure
@@ -23,3 +50,7 @@
 ### Using PXO
 1. can use EBSD orientation data export
 2. can sample orientations from CTF file from EBSD data export (being worked on)
+
+# Space partitioning
+1. complex binary space partition which evolves tempoally in state-space
+2. Compelx space partitions having centroidal and boundary mobility. 
