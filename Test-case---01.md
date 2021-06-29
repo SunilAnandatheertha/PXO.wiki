@@ -1,3 +1,99 @@
+# **Start here for test cases**
+NOTE: `Definition` listing is at the end of this page.
+From **FILE ACCESS**: `gss2d.m --> Build___INPUT_PARAMS___Struct.m`, check the following parameters are set to right values below:
+
+`Set the lattice parameters:`
+
+> * Lattice.type.square     = 1
+> * Lattice.type.triangular = 0
+> * Lattice.type.hexagonal  = 0
+> * Lattice.size.i          = 100;
+> * Lattice.size.j          = 100;
+> * Lattice.size.i_incr     = 1.0;
+> * Lattice.size.j_incr     = 1.0;
+> * Lattice.size.Pert_Fac   = 0;
+
+`Specify how many states are needed`
+
+> * Lattice.q               = 2^1;----_**See definition**_
+
+`Specify SLSP details`
+
+> * Lattice.zener.slsp.want_slsp = 1;----_**See definition**_
+> * Lattice.zener.slsp.Vol_Frac  = 1.00;----_**See definition**_
+
+`Specify SLSPC details`
+
+> * Lattice.zener.slspc.want_slspc            = 0;----_**See definition**_
+> * Lattice.zener.slspc.typeofcluster         = {'circular'   , 1,
+>                                               `'oval'       , 0,
+>                                               `'rectangluar', 0,
+>                                               `'randomized'};
+> * Lattice.zener.slspc.noslspclusters        = 10;----_**See definition**_
+> * Lattice.zener.slspc.clusterdistr          = {'circular'   , 0,
+>                                               `'oval'       , 0,
+>                                               `'rectangluar', 0,
+>                                               `'triangular' , 0,
+>                                               `'hexagfonal' , 0,
+>                                               `'randomized' , 1};
+> * Lattice.zener.slspc.islspcvf              = 05.00;----_**See definition**_
+> * Lattice.zener.slspc.radiusfactorforcircle = 0.0500;----_See illustration: _
+> * Lattice.zener.slspc.cif                   = 0.800;----_See illustration: _
+
+`Specify fibrous slsp array details`
+
+> * Lattice.zener.cnt.want_cnt                 = 0;----_**See definition**_
+> * Lattice.zener.cnt.noofcnt                  = 0032----_**See definition**_
+> * Lattice.zener.cnt.NpCNT                    = 0050;
+> * Lattice.zener.cnt.genradiusfactor          = 1.00;
+> * Lattice.zener.cnt.cntinsidefactor          = 0.95;
+> * Lattice.zener.cnt.thicknessfactor          = 1.00;
+> * Lattice.zener.cnt.startingangle            = 0;
+> * Lattice.zener.cnt.thetaone                 = 000;
+> * Lattice.zener.cnt.thetatwo                 = 030;
+> * Lattice.zener.cnt.overlaycntsinlatticeplot = 1;
+> * Lattice.zener.cnt.ROTATEiCNTs              = 1;
+> * Lattice.zener.cnt.rotateallaboutsameangle  = 0;
+> * Lattice.zener.cnt.icntrotang               = 5;
+
+`Specify fibre cluster details (to do)`
+
+> * Lattice.zener.cntc.want_CNTC      = 0;----_**See definition**_
+> * Lattice.zener.cntc.nocntclusters  = 1;
+
+`Specify energy min. procedure (to do)`
+
+> * MC_Param.delE_calc.discrete       = 1;----_**See definition**_
+> * MC_Param.delE_calc.continuous     = 0;
+
+`Specify how many nearest neighbours to consider`
+
+> * MC_Param.Num_Nearest_Neigh_Level.lattice_square     = 1;----_**See definition**_
+> * MC_Param.Num_Nearest_Neigh_Level.lattice_triangular = 1;
+> * MC_Param.Num_Nearest_Neigh_Level.lattice_hexagonal  = 1;
+
+`Which MC step should I start form (keep 1)`
+
+> * MC_Param.StartFrom_MCStep = 1;----_**See definition**_
+
+`Total number of Monte-Carlo time steps (simulation step)`
+
+> * MC_Param.Num_MC_Steps     = 2E3;----_**See definition**_
+
+`Which algorithm to use?`
+
+> * MC_Param.MCP__ALGORITHM   = 01;
+
+`Other MC details`
+
+> * MC_Param.dimensionality   = '2d';
+> * MC_Param.WeightMatrixID   = 'symm_03';
+> * MC_Param.constant_centre  = 2;
+> * MC_Param.Consider_Energy  = 1;
+
+> MC_Loop.DataOperation.txtwriteint   = 0.5E3;----_**See definition**_
+
+***
 
 ![FileFolderStructure](https://github.com/SunilAnandatheertha/PXO/blob/main/Test_Cases/PXO_TestCases_01/FilesFolders.jpg)
 Functions needed to generate the grain structures are perform a basic visualization are in A. rng is initialized to 1 for previously mentioned reasons. To write the results, a few folders are needed and a few may be generated. These are detailed now. B shows the parameters of the simulation written to simparameters folder. Results are written as data files and image files, as shown in C. D shows the details of the plots folder showing further subfolders, the names being self-explanatory. E shows subfolders in datafiles folder. The break up of E into E1 to E4 is indicated. E1 stores coordinate of all lattice sites, E2 stores the indices of the location of various second phase particles, E3 stores the indicies of characterized grain structure and E4 stores the evolving grain structure metadata in the form of state values. 
