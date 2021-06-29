@@ -19,7 +19,7 @@ yscale = 1.0; % not equal to zero
 origshiftx = +0.0;
 origshifty = +0.0;
 ```
-to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation)
+to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#random-grains)
 
 * Voronoi tessellation over a triangular lattice: Hexagonal grains
 1. STEP 1: `open voronoigrainstructure_new.m`
@@ -31,4 +31,4 @@ y_lim = 10;
 h_dist = 1;
 v_dist_factor = 1;
 ```
-to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation)
+to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#hexagonal-grains)
