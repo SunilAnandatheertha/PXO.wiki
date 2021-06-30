@@ -18,9 +18,8 @@
 5. gradient GS
 6. grains with smooth GB
 7. grains with tortuous GB
-8. Independent Voronoi tessellated (VT) GS with hexagonal grains
-9. Independent VT GS with randomnly shpaed grains
-10. MC derived equivalent VT GS
+8. Independent Voronoi tessellated (VT) GS: Currently, only 2D is available. Three types of lattices are possible, and these are random, rectangular and triangular. Together, they allow Voronoi tessellated random, rectangular and hexagonal grains respectively. Number of grains, size of grains, and aspect ratio of grains can be generated. Hexagonal grains with zigzag or armchair chirality may be generated. Rectangular grains can be made square grains as well, as the latter is subset of former. Long edge of a rectangular grain can be made to align either with x or y. These changes can be introduced by giving different values to a set of defining parameters for each case. A gradient may also be introduced if desired in each of these cases. Values of these parameters to obtain the grain structures have been detailed [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation)
+9. MC derived equivalent VT GS
 
 ***
 
