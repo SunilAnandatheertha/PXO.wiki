@@ -3,6 +3,9 @@ All parameters to be changed in `voronoigrainstructure_new.m`. Necessary files (
 2. `make_hex_grain_structure_v2.m`
 3. `VoronoiLimit.m`
 
+# Rectangular grains
+![VT-01](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/VorTess/Rect-01.jpg)
+
 # Hexagonal grains
 ![VT-01](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/VorTess/Hex-01.jpg)
 
