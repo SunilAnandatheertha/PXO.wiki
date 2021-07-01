@@ -77,3 +77,6 @@ bs_ext = [startx         starty;
           startx         starty+lengthy;
           startx         starty];
 ```
+
+## generating pixellated grain structure equivalent of the Voronoi tessellated grain structure
+By setting the below parameter, pixellated grain structure can be generated. An example can be seen [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#pixellated-grain-structure-equivalent-of-the-voronoi-tessellated-grain-structure)
