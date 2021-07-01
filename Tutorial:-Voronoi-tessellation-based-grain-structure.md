@@ -8,16 +8,16 @@ All parameters to be changed in `VTGS_V1.m`. Necessary files are
 2. STEP 2: Set `type = 'random';` under `case random`
 3. STEP 3: Set the following:
 ```
-startx  = 0;
-starty  = 0;
-lengthx = 5;
-widthy  = 5;
-Nopoints_i = 10;
-Nopoints_j = 10;
-xscale = 1.0; % not equal to zero
-yscale = 1.0; % not equal to zero
-origshiftx = +0.0;
-origshifty = +0.0;
+startx  = value;
+starty  = value;
+lengthx = value;
+widthy  = value;
+Nopoints_i = value;
+Nopoints_j = value;
+xscale = value;
+yscale = value;
+origshiftx = value;
+origshifty = value;
 ```
 to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#random-grains)
 
@@ -26,12 +26,12 @@ to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Vo
 2. STEP 2: Set `type = 'rect;'
 3. STEP 3: Set the following:
 ```
-startx  = 0;
-starty  = 0;
-lengthx = 5;
-widthy  = 5;
-incr_i = 0.5;
-incr_j = 0.5;
+startx  = value;
+starty  = value;
+lengthx = value;
+widthy  = value;
+incr_i = value;
+incr_j = value;
 ```
 
 * Voronoi tessellation over a triangular lattice: Hexagonal grains
@@ -39,10 +39,10 @@ incr_j = 0.5;
 2. STEP 2: Set `type = 'hex;'
 3. STEP 3: Set the following:
 ```
-x_lim = 5;
-y_lim = 10;
-h_dist = 1;
-v_dist_factor = 1;
+x_lim = value;
+y_lim = value;
+h_dist = value;
+v_dist_factor = value;
 ```
 to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#hexagonal-grains)
 
@@ -51,23 +51,22 @@ to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Vo
 2. STEP 2: Set `type = 'rect_hex;'
 3. STEP 3: Set the following:
 ```
-startx   = 0;
-starty   = 0;
-lengthx  = 5;
-lengthy  = 5;
+startx   = value;
+starty   = value;
+lengthx  = value;
+lengthy  = value;
         
-incr_i = 1.0;
-incr_i_fac = 0.25;
-incr_j = 1.0;
-incr_j_fac = 0.5;
+incr_i     = value;
+incr_i_fac = value;
+incr_j     = value;
+incr_j_fac = value;
 
-bs_ext = [1.0 1.0;
-          4.0 0.0;
-          5.0 4.0;
-          1.5 2.0;
-          1.0 1.0];
+bs_ext = [value value;
+          value value;
+          value value;
+          value value;
+          value value];
 ```
-
 to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#grains-generated-on-a-triangular-rectangular-interweived-lattice). NOTE: `bs_ext` may be used as provided above or as following, in which case, a rectangular domain will be used!
 
 ```
