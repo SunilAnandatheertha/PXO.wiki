@@ -33,6 +33,7 @@ widthy  = value;
 incr_i  = value;
 incr_j  = value;
 ```
+to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#rectangular-grains)
 
 ## Voronoi tessellation over a triangular lattice: Hexagonal grains
 1. STEP 1: `open VTGS_V1.m`
