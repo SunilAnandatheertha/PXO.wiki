@@ -30,12 +30,15 @@
 1. Rapid estimation of intercept grain sizes
 2. Frontal algorithm based grain area identification and grain structure segmentation into grains
 3. Orientation based grain size statistics
+4. Grain area statistics of Voronoi tessellation
+
 ***
 
 # Grain structure export format
 1. .CTF format: Up and running for 2 phases.
 2. .JSON format: Being worked on.
 3. .INP format: Voronoi tessellation based GS: PXO-matlab to PXO-python to ABAQUS to .INP file
+
 ***
 
 # Texture/orientation mapping to grain structure
