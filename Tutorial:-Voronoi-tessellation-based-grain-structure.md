@@ -3,7 +3,7 @@ All parameters to be changed in `VTGS_V1.m`. Necessary files are
 2. `make_hex_grain_structure_v2.m`. NO change needed.
 3. `VoronoiLimit.m`. NO change needed.
 
-* Voronoi tessellation over a random lattice: Grains of random geometry
+## Voronoi tessellation over a random lattice: Grains of random geometry
 1. STEP 1: `open VTGS_V1.m`
 2. STEP 2: Set `type = 'random';` under `case random`
 3. STEP 3: Set the following:
@@ -21,7 +21,7 @@ origshifty = value;
 ```
 to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#random-grains)
 
-* Voronoi tessellation over a rectangular lattice: Rectangular grains
+## Voronoi tessellation over a rectangular lattice: Rectangular grains
 1. STEP 1: `open VTGS_V1.m`
 2. STEP 2: Set `type = 'rect;'
 3. STEP 3: Set the following:
@@ -34,7 +34,7 @@ incr_i = value;
 incr_j = value;
 ```
 
-* Voronoi tessellation over a triangular lattice: Hexagonal grains
+## Voronoi tessellation over a triangular lattice: Hexagonal grains
 1. STEP 1: `open VTGS_V1.m`
 2. STEP 2: Set `type = 'hex;'
 3. STEP 3: Set the following:
@@ -46,7 +46,7 @@ v_dist_factor = value;
 ```
 to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#hexagonal-grains)
 
-* Voronoi tessellation over a rectangular-triangular mixed lattice
+## Voronoi tessellation over a rectangular-triangular mixed lattice
 1. STEP 1: `open VTGS_V1.m`
 2. STEP 2: Set `type = 'rect_hex;'
 3. STEP 3: Set the following:
