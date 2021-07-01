@@ -1,9 +1,13 @@
-# Generating 2-dimensional grains: Grain growth simulation
-1. Verify Zener equation relating grain size, particle size and particle volume fraction
-2. Study grain growth kinetics
-3. Study the effect of particle distributions, 4. particle morphologies, 5. temperature distribution, 6. boundary conditions (being worked on), 7. domain shape (currently rectangle and square only. Others are being worked on), and 8. sampling anisotropies
-9. cryst. miso. based GS evolution (being worked on)
-10. Growth of equivalent Voronoi tessellations
+### Generating 2-dimensional grains: Grain growth simulation
+1. Study grain growth kinetics
+2. Study the effect of particle distributions
+3. Study the effect of particle morphologies
+4. Study the effect of temperature distribution
+5. Study the effect of sampling anisotropies
+6. Study the effect of boundary conditions (being worked on)
+7. Study the effect of domain shape (currently rectangle and square only. Others are being worked on)
+8. Cryst. miso. based GS evolution (being worked on)
+9. Growth of equivalent Voronoi tessellations (being worked on)
 
 ### Grain structure morphology development
 1. Ising type GS
