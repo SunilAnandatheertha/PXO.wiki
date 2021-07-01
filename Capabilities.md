@@ -54,3 +54,19 @@
 # Space partitioning
 1. complex binary space partition which evolves tempoally in state-space
 2. Compelx space partitions having centroidal and boundary mobility. 
+
+*** 
+
+# Visualization capabilities
+
+### Grain structure visualization
+1. Monte-Carlo derived grain structure: pixellated grains with/without boundaries
+2. Monte-Carlo derived grain structure: brain boundaries with/without grain interior visualization
+3. Monte-Carlo derived grain structure: particles
+4. Monte-Carlo derived grain structure: grains as patches
+5. Voronoi-tessellation grain structure: grains as patches with/without boundaries
+6. All visualization within mtex after PXO data is imported in mtex
+
+### Grain structure data visualization
+1. Histogram of size parameters - from both, PXO and mtex based analysis data
+2. Voronoi tessellated grains coloured based on grain area
