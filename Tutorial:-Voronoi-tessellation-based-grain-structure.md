@@ -46,7 +46,7 @@ v_dist_factor = 1;
 ```
 to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#hexagonal-grains)
 
-* Voronoi tessellation over a triangular lattice: Hexagonal grains
+* Voronoi tessellation over a rectangular-triangular mixed lattice
 1. STEP 1: `open VTGS_V1.m`
 2. STEP 2: Set `type = 'rect_hex;'
 3. STEP 3: Set the following:
@@ -61,14 +61,15 @@ incr_i_fac = 0.25;
 incr_j = 1.0;
 incr_j_fac = 0.5;
 
-bs_ext = [1 1;
-          4 0;
-          5 4;
-          1.5 2;
-          1 1];
+bs_ext = [1.0 1.0;
+          4.0 0.0;
+          5.0 4.0;
+          1.5 2.0;
+          1.0 1.0];
 ```
-to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#hexagonal-grains)
-NOTE: `bs_ext` may be used as provided above or as following, in which case, a rectangular domain will be used!
+
+to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#grains-generated-on-a-triangular-rectangular-interweived-lattice). NOTE: `bs_ext` may be used as provided above or as following, in which case, a rectangular domain will be used!
+
 ```
 bs_ext = [startx         starty;
           startx+lengthx starty;
