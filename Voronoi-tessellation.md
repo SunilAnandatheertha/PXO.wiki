@@ -18,3 +18,6 @@ All parameters to be changed in `voronoigrainstructure_new.m`. Necessary files (
 
 # Grains generated on a triangular-rectangular interweived lattice
 ![VT-05](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/VorTess/RectHex-01.jpg)
+
+# Pixellated grain structure equivalent of the Voronoi tessellated grain structure
+https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/VorTess/VTGS_Pixellated-01.jpg
