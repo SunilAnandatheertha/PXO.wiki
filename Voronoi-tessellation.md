@@ -20,4 +20,4 @@ All parameters to be changed in `voronoigrainstructure_new.m`. Necessary files (
 ![VT-05](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/VorTess/RectHex-01.jpg)
 
 # Pixellated grain structure equivalent of the Voronoi tessellated grain structure
-![VT-06]()
+![VT-06](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/VorTess/VT-GS-Pixellated-withstat-1.jpg)
