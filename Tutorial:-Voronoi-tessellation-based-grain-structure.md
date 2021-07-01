@@ -8,14 +8,14 @@ All parameters to be changed in `VTGS_V1.m`. Necessary files are
 2. STEP 2: Set `type = 'random';` under `case random`
 3. STEP 3: Set the following:
 ```
-startx  = value;
-starty  = value;
-lengthx = value;
-widthy  = value;
+startx     = value;
+starty     = value;
+lengthx    = value;
+widthy     = value;
 Nopoints_i = value;
 Nopoints_j = value;
-xscale = value;
-yscale = value;
+xscale     = value;
+yscale     = value;
 origshiftx = value;
 origshifty = value;
 ```
@@ -30,8 +30,8 @@ startx  = value;
 starty  = value;
 lengthx = value;
 widthy  = value;
-incr_i = value;
-incr_j = value;
+incr_i  = value;
+incr_j  = value;
 ```
 
 ## Voronoi tessellation over a triangular lattice: Hexagonal grains
@@ -39,8 +39,8 @@ incr_j = value;
 2. STEP 2: Set `type = 'hex;'
 3. STEP 3: Set the following:
 ```
-x_lim = value;
-y_lim = value;
+x_lim  = value;
+y_lim  = value;
 h_dist = value;
 v_dist_factor = value;
 ```
@@ -51,10 +51,10 @@ to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Vo
 2. STEP 2: Set `type = 'rect_hex;'
 3. STEP 3: Set the following:
 ```
-startx   = value;
-starty   = value;
-lengthx  = value;
-lengthy  = value;
+startx     = value;
+starty     = value;
+lengthx    = value;
+lengthy    = value;
         
 incr_i     = value;
 incr_i_fac = value;
