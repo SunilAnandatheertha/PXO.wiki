@@ -77,6 +77,29 @@ bs_ext = [startx         starty;
           startx         starty+lengthy;
           startx         starty];
 ```
+## Voronoi tessellation over a rectangular-triangular mixed lattice
+1. STEP 1: `open VTGS_V1.m`
+2. STEP 2: Set `type = 'rand_exponent;'
+3. STEP 3: Set the following:
+```
+startx     = value;
+starty     = value;
+lengthx    = value;
+lengthy    = value;
+Nopoints_i = value;
+Nopoints_j = value;
+xscale     = value;
+yscale     = value;
+origshiftx = value;
+origshifty = value;
+
+constantx  = value;
+exponentx  = value;
+        
+constanty  = value;
+exponenty  = value;
+```
+to values as indicated [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#gradient-voronoi-tessellated-grain-structures).
 
 ## generating pixellated grain structure equivalent of the Voronoi tessellated grain structure
 By setting the below parameter, pixellated grain structure can be generated. An example can be seen [HERE] (link may not show properly. Pplease go the appropriate section in the webpage opened by the link)(https://github.com/SunilAnandatheertha/PXO/wiki/Voronoi-tessellation#pixellated-grain-structure-equivalent-of-the-voronoi-tessellated-grain-structure)
