@@ -33,6 +33,7 @@
 * [Kernel functions](https://github.com/SunilAnandatheertha/PXO/wiki/Kernel-function)
 * [Algorithms & pseudo codes](https://github.com/SunilAnandatheertha/PXO/wiki/Algorithms-&-pseudo-codes)
 * [Material defs. and params.](https://github.com/SunilAnandatheertha/PXO/wiki/Material-defs-and-params)
+* [Space partitioning](https://github.com/SunilAnandatheertha/PXO/wiki/Space-partitioning-basics)
 
 **REFERENCES**
 * [Theory bibliography](https://github.com/SunilAnandatheertha/PXO/wiki/Bibliography)
