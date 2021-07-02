@@ -1,2 +1,28 @@
 **Particle limited grain growth**
 ***
+1. Use `XTal_Start_level_n().m` to set and check folders. It also sets up some basic figure options.
+***
+2. Set the following properties in `Build___INPUT_PARAMS___Struct().m`
+```
+Lattice.size.i          = 50;
+Lattice.size.j          = 50;
+Lattice.q               = 10;
+Lattice.zener.slsp.want_slsp = 1;
+Lattice.zener.slsp.Vol_Frac  = 5.000; % IN PERCENTAGE
+MC_Param.Num_MC_Steps     = 10000; 
+MC_Param.MCP__ALGORITHM   = 1;
+MC_Loop.DataOperation.txtwriteint          = 1000;
+```
+***
+3. Use `Build___INPUT_PARAMS___Struct()` to provide input parameters
+***
+4. USe `Initialize___MCSolver_DATA().m` to initialize the data
+***
+5. Use `plazp2d().m` to visualize particle locations, as in below image.
+![Tutorial-01-A](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Tutorials/Basic01/tutorial_basic_PXO_GS_Particles.jpg)
+***
+6. Use `Minimize_Del_H_2D().m` to simulate grain growth.
+***
+7. Use `[CFN] = plotgrainstructure2d(colorplot,grainboundarylineplot,pitf, CFN)` to visualize grain structure. Set `colorplot = 0` if colour plots of grains are not needed, `grainboundarylineplot = 1` to plot the grain boundaries,`pitf = 0` to avoid printing visualization to .jpeg file, and `CFN = 998` for Current Figure Number. PLease retain the last option until further update. Grain structure may not be the same as seen below (not if `rng(1)` is set initially). 
+![Tutorial-01-B](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Tutorials/Basic01/tutorial_basic_PXO_GS_VIZ_M10000_01.jpg)
+Appropriate changes to values for variables `colorplot` and `grainboundarylineplot` are provided in above figures.
