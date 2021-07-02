@@ -77,7 +77,7 @@ bs_ext = [startx         starty;
           startx         starty+lengthy;
           startx         starty];
 ```
-## Voronoi tessellation over a rectangular-triangular mixed lattice
+## Voronoi tessellation over a random spatially gradient matrix
 1. STEP 1: `open VTGS_V1.m`
 2. STEP 2: Set `type = 'rand_exponent;'
 3. STEP 3: Set the following:
