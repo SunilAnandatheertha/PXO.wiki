@@ -26,3 +26,5 @@ MC_Loop.DataOperation.txtwriteint          = 1000;
 7. Use `[CFN] = plotgrainstructure2d(colorplot,grainboundarylineplot,pitf, CFN)` to visualize grain structure. Set `colorplot = 0` if colour plots of grains are not needed, `grainboundarylineplot = 1` to plot the grain boundaries,`pitf = 0` to avoid printing visualization to .jpeg file, and `CFN = 998` for Current Figure Number. PLease retain the last option until further update. Grain structure may not be the same as seen below (not if `rng(1)` is set initially). 
 ![Tutorial-01-B](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Tutorials/Basic01/tutorial_basic_PXO_GS_VIZ_M10000_01.jpg)
 Appropriate changes to values for variables `colorplot` and `grainboundarylineplot` are provided in above figures.
+
+This type of data visualization gives limited information, but is very fast compared to others avaiable in PXO and also that which can be made using 3rd party programs, as of 01-07-2021.
