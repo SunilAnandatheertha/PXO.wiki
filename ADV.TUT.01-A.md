@@ -14,6 +14,9 @@ To use MTEX and anlysize the grain struicture, use the following:
         1, GrainSizes_mtex_TRIALS, numNeighbors_mtex_TRIALS, equivalentRadius_mtex_TRIALS,...
         ShapeFactor_mtex_TRIALS, AspectRatio_mtex_TRIALS, GS_Plot_Options);
 ```
+The below visuzlizations have been made for demonstration. All grain structure operations and visualixzations made available in PXO could be used (however, not all operations have been tested. Also, this process is not error free.)
+
+![Tutorial Adv 01-A](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Tutorials/Basic02/tutorial_basic_mtex_GS_VIZ_M10000_01.jpg)
 
 Do remember to use the following, before the above function call is made.
 ```
