@@ -1,4 +1,4 @@
-Moving oni from [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.01-SLSP.01), use the following to enable grain detection using PXO.
+Moving on from [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.01-SLSP.01), use the following to enable grain detection using PXO.
 ```
     [TimeSteps, All_Grains_time, All_GrainBoundaries_time, All_GrainAreas_time, GBL_time,...
         All_GrainEqGrainSize_time, GrainCentroid_xy_time, ogn, CFN, FileLocations, GenericFileName,...
@@ -41,4 +41,9 @@ ans =
 Each of the 13 columns correspond to a grain `ng.(q=1)` in `ng.1 = 1:Ng.1`. The value itseld, provides the area of the corresponding grain. Other similar variables have similar construct.
 
 ![Basic tutorial 02 - A](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Tutorials/Basic02/tutorial_basic_PXO_GS_VIZ_M10000_01_Frontalalg.jpg)
+
+Bar graph below each temporal slice of GS shows the partitioning of number of grains with each state. `Ng` provides number of grains and `q` provides the corresponding state in `1:Q`.
+
 ***
+![Basic tutorial 02 - B](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Tutorials/Basic02/tutorial_basic_PXO_GS_VIZ_M10000_01_Patches.jpg)
+Each grain can be visualized as patch as above using `plot__Grain_Structure_in_patches('2d', TimeSteps, All_Grains_time)`. Alternatively, pixellated visualization can also be made using `plot__Grain_Structure_in_pixels('2d', TimeSteps, All_Grains_time)`. Here, `TimeSteps` and `All_Grains_time` are outputs from `[...] = Characterize_Grain_Structure_2D(...)` used previosly.
