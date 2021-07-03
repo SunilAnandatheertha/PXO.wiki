@@ -31,3 +31,11 @@ GS_Plot_Options_Choices = {'DontPLotAnything',...
                             'OrientationsIPFColorKeyed,GB,Phases'};
 GS_Plot_Options = GS_Plot_Options_Choices{3};
 ```
+***
+## OUTPUT DESCRIPTION
+```
+>> GrainSizes_mtex_TRIALS
+GrainSizes_mtex_TRIALS =
+  1×1 cell array
+    {10×1 cell}
+```
