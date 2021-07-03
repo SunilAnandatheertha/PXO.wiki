@@ -13,3 +13,6 @@ PLOT_HISTOGRAMS_GSANA_RESFRMMTEX_V1('numNeighDistribution_hist_plotMarkup_sjkhvb
 PLOT_HISTOGRAMS_GSANA_RESFRMMTEX_V1('ShapeFactor_hist_plotMarkup_sjkhvbke78',  MCSlices, TOTAL_TRIALS, ShapeFactor_mtex_TRIALS, [])
 PLOT_HISTOGRAMS_GSANA_RESFRMMTEX_V1('AspectRatio_hist_plotMarkup_sjkhvbke78',  MCSlices, TOTAL_TRIALS, AspectRatio_mtex_TRIALS, [])
 ```
+
+Histograms oibtained from above, are provided below.
+![Histograms of grain structure parameters](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Tutorials/Advanced01A/histograms01.jpg)
