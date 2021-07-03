@@ -1,4 +1,4 @@
-Moving forward from [HERE](), set the following if the simulation trial is the 1st one.
+Moving forward from [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.02-SLSP.01), set the following if the simulation trial is the 1st one.
 ```
         GrainSizes_mtex_TRIALS          = cell(1, TOTAL_TRIALS);
         numNeighbors_mtex_TRIALS        = cell(1, TOTAL_TRIALS);
