@@ -47,3 +47,5 @@ Bar graph below each temporal slice of GS shows the partitioning of number of gr
 ***
 ![Basic tutorial 02 - B](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/Tutorials/Basic02/tutorial_basic_PXO_GS_VIZ_M10000_01_Patches.jpg)
 Each grain can be visualized as patch as above using `plot__Grain_Structure_in_patches('2d', TimeSteps, All_Grains_time)`. Alternatively, pixellated visualization can also be made using `plot__Grain_Structure_in_pixels('2d', TimeSteps, All_Grains_time)`. Here, `TimeSteps` and `All_Grains_time` are outputs from `[...] = Characterize_Grain_Structure_2D(...)` used previosly.
+
+[NEXT STEPS HERE](https://github.com/SunilAnandatheertha/PXO/wiki/ADV.TUT.01-A)
