@@ -21,7 +21,7 @@ Open MATLAB (see [requirements](https://github.com/SunilAnandatheertha/PXO/wiki/
 4. [Basic tutorial 02](https://github.com/SunilAnandatheertha/PXO/wiki/Tutorial:-Voronoi-tessellation-based-grain-structure): **Generate Grain structure from Voronoi tessellation**:  Currently, you can use PXO to make Voronoi tessellation based grain structure over a triangular, rectangular and random lattice.
 ***
 ## Advanced tutorials: Grain structure generation
-1. [Advanced tutorial 01](): **Grain structure analysis using mtex**
+1. [Advanced tutorial 01](https://github.com/SunilAnandatheertha/PXO/wiki/ADV.TUT.01-A): **Grain structure analysis using mtex**
 1. [Advanced tutorial 02](): **Generating grain morphological anisotropy**:  .
 2. [Advanced tutorial 03](https://github.com/SunilAnandatheertha/PXO/wiki/Test-case--03): **Including Metropolis transition probability**:  .
 3. [Advanced tutorial 04](): **Including Metropolis transition probability field**:  .
