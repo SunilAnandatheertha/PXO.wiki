@@ -1,4 +1,4 @@
-![Welcome to PXO](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/General/Welcome%20to%20PXO.v.1.0.jpg)
+<!--- ![Welcome to PXO](https://github.com/SunilAnandatheertha/PXO/blob/main/Wiki_images/General/Welcome%20to%20PXO.v.1.0.jpg) --->
 
 **PXO** stands for Poly-XTAL Operations. It is an open-source, MATLAB codebase for generating, analyzing and exporting complex space partitions such as multi-phase metallic grain structures. Poly-XTAL operations is named after the various operations which lead to its functionalities relating to poly-crystalline structures. It is useful for mathematicians, statistical mechanists, material scientists and computational geologiests. This wiki has pages for users, developers and collaborators.
 
