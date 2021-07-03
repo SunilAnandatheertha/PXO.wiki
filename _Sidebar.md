@@ -31,9 +31,9 @@
 * [Pott's model](https://github.com/SunilAnandatheertha/PXO/wiki/Pott's-model)
 * [Boundary conditions](https://github.com/SunilAnandatheertha/PXO/wiki/Boundary-condition)
 * [Kernel functions](https://github.com/SunilAnandatheertha/PXO/wiki/Kernel-function)
-<!--- * [Algorithms & pseudo codes](https://github.com/SunilAnandatheertha/PXO/wiki/Algorithms-&-pseudo-codes) --->
 * [Material defs. and params.](https://github.com/SunilAnandatheertha/PXO/wiki/Material-defs-and-params)
 * [Space partitioning](https://github.com/SunilAnandatheertha/PXO/wiki/Space-partitioning-basics)
+<!--- * [Algorithms & pseudo codes](https://github.com/SunilAnandatheertha/PXO/wiki/Algorithms-&-pseudo-codes) --->
 
 **REFERENCES**
 * [Theory bibliography](https://github.com/SunilAnandatheertha/PXO/wiki/Bibliography)
