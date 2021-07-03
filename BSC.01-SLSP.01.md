@@ -28,3 +28,4 @@ MC_Loop.DataOperation.txtwriteint          = 1000;
 Appropriate changes to values for variables `colorplot` and `grainboundarylineplot` are provided in above figures.
 
 This type of data visualization gives limited information, but is very fast compared to others avaiable in PXO and also that which can be made using 3rd party programs, as of 01-07-2021.
+[NEXT STEPS HERE](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.02-SLSP.01)
