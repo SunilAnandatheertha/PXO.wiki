@@ -1,3 +1,8 @@
-* REF-001
-* REF-002
-* REF-003
+1. R.J. Baxter, Exactly Solved Model in Statistical Mechanics, Academic press, Harcourt Brace Jovanovich, 1989.
+2. D. Weaire, S. Mcmurry, Some Fundamentals of Grain Growth, Solid State Phys. - Adv. Res. Appl. 50 (1996) 1–36. https://doi.org/10.1016/S0081-1947(08)60603-7.
+3. M.P. Anderson, D.J. Srolovitz, G.S. Grest, P.S. Sahni, Computer simulation of grain growth-I. Kinetics, Acta Metall. 32 (1984) 783–791. https://doi.org/10.1016/0001-6160(84)90151-2.
+4. M.P. Anderson, G.S. Grest, R.D. Doherty, K. Li, D.J. Srolovitz, Inhibition of grain growth by second phase particles: Three dimensional Monte Carlo computer simulations, Scr. Metall. 23 (1989) 753–758. https://doi.org/10.1016/0036-9748(89)90525-5.
+5. D.J. Srolovitz, M.P. Anderson, G.S. Grest, P.S. Sahni, Computer simulation of grain growth-III. Influence of a particle dispersion, Acta Metall. 32 (1984) 1429–1438. https://doi.org/10.1016/0001-6160(84)90089-0.
+6. P.A. Manohar, M. Ferry, T. Chandra, Five Decades of the Zener Equation, ISIJ Int. 38 (1998) 913–924. https://doi.org/10.2355/isijinternational.38.913.
+7. W.B. Li, K.E. Easterling, The influence of particle shape on zener drag, Acta Metall. Mater. 38 (1990) 1045–1052. https://doi.org/10.1016/0956-7151(90)90177-I.
+8. F. Roters, P. Eisenlohr, L. Hantcherli, D.D. Tjahjanto, T.R. Bieler, D. Raabe, Overview of constitutive laws, kinematics, homogenization and multiscale methods in crystal plasticity finite-element modeling: Theory, experiments, applications, Acta Mater. 58 (2010) 1152–1211. https://doi.org/10.1016/j.actamat.2009.10.058
