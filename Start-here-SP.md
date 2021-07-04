@@ -1,1 +1,1 @@
-.
+See [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Space-partitioning-basics) for a theory of space partitioning in the context of PXO.
