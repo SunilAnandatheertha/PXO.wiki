@@ -16,3 +16,7 @@ Current version can only generate the following second phase particle geometries
 
 ## Simulation temperature
 1. Only working with zero-Kelvin temperature based transition probability
+
+
+
+Limitations can also be understood by having a look at the [PERFORMANCE](https://github.com/SunilAnandatheertha/PXO/wiki/Performance) page.
