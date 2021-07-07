@@ -5,7 +5,7 @@ There is no need to install PXO yet, though it is planned as the repo grows. Jus
 
 # OLD OLD VERSIONS !!
 
-If for some reason that only you may be knowing, you wish to try out the grand old 2D version, try:
+If for some reason, you wish to try out the grand old 2D version, try:
 
 sunil anandatheertha (2021). Monte carlo simulation of two dimensional grain growth - code - version No. 1 (basic) (https://www.mathworks.com/matlabcentral/fileexchange/34784-monte-carlo-simulation-of-two-dimensional-grain-growth-code-version-no-1-basic), MATLAB Central File Exchange. Retrieved February 7, 2021.
 
