@@ -2,6 +2,7 @@
 Please see [HERE](https://github.com/SunilAnandatheertha/PXO/wiki/Installation-instructions)
 ***
 ## Basic tutorials: Grain structure generation
+0. [Automated test 01](https://github.com/SunilAnandatheertha/PXO/wiki/Automated-test---1)
 1. [Basic tutorial 01-A](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.01-SLSP.01): **Set data and solve ||| Do basic grain structure visualization**
 2. [Basic tutorial 01-B](https://github.com/SunilAnandatheertha/PXO/wiki/BSC.02-SLSP.01): **Extract grain structure information using PXO**
 4. [Basic tutorial 02](https://github.com/SunilAnandatheertha/PXO/wiki/Tutorial:-Voronoi-tessellation-based-grain-structure): **Generate Grain structure from Voronoi tessellation**:  Currently, you can use PXO to make Voronoi tessellation based grain structure over a triangular, rectangular and random lattice.
