@@ -4,7 +4,10 @@
 
 2. Jakob Sievers (2021). VoronoiLimit(varargin) (https://www.mathworks.com/matlabcentral/fileexchange/34428-voronoilimit-varargin), MATLAB Central File Exchange. Retrieved June 29, 2021. `USED TO CLIP VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}
 
-3. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019.  `USED TO MAKE TRIANGULAR LATTICE TO GENERATE HEXAGONAL VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}. Original code is below:
+3. Depriester et al., (2020). MTEX2Gmsh: a tool for generating 2D meshes from EBSD data. Journal of Open Source Software, 5(52), 2094, https://doi.org/10.21105/joss.02094. {MUST BE INSTALLED SEPERATELY, IF NEEDED}
+
+4. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019.  `USED TO MAKE TRIANGULAR LATTICE TO GENERATE HEXAGONAL VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}. Original code is below:
+
 ```
 clear all; close all; clc;
 %% Triangular grid information
