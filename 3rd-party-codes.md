@@ -1,4 +1,4 @@
-## The following 3rd party codes have been used in some areas of PXO program
+## The following 3rd party codes (have been used) / (is needed) in some areas of PXO program
 
 1. MTEX: https://mtex-toolbox.github.io/. `USED TO WORK ON TEXTURE AND GRAIN STRUCTURE ANALYSIS`. {MUST BE INSTALLED SEPERATELY, IF NEEDED}
 
