@@ -8,7 +8,7 @@
 
 4. Depriester et al., (2020). MTEX2Gmsh: a tool for generating 2D meshes from EBSD data. Journal of Open Source Software, 5(52), 2094, https://doi.org/10.21105/joss.02094. {MUST BE INSTALLED SEPERATELY, IF NEEDED}
 
-4. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019.  `USED TO MAKE TRIANGULAR LATTICE TO GENERATE HEXAGONAL VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}. Original code is below:
+5. https://uk.mathworks.com/matlabcentral/answers/474193-how-to-generate-points-in-triangular-lattice-pattern: Michael Madelaire on 31 Jul 2019.  `USED TO MAKE TRIANGULAR LATTICE TO GENERATE HEXAGONAL VORONOI TESSELLATION`. {INCLUDED IN PXO DISTRIBUTION}. Original code is below:
 
 ```
 clear all; close all; clc;
@@ -45,4 +45,4 @@ ylim([-v_dist, y_lim+v_dist]);
 ```
 Above has been reproduced in this wiki page to maintain original source. It has been modified (@sunilanandatheertha) accordingly to support PXO.
 
-4. Grigor Browning (2021). num2clip: copy numerical arrays to clipboard (https://www.mathworks.com/matlabcentral/fileexchange/8472-num2clip-copy-numerical-arrays-to-clipboard), MATLAB Central File Exchange. Retrieved June 17, 2021. {INCLUDED IN PXO DISTRIBUTION}
+6. Grigor Browning (2021). num2clip: copy numerical arrays to clipboard (https://www.mathworks.com/matlabcentral/fileexchange/8472-num2clip-copy-numerical-arrays-to-clipboard), MATLAB Central File Exchange. Retrieved June 17, 2021. {INCLUDED IN PXO DISTRIBUTION}
