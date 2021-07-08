@@ -4,6 +4,7 @@
 * [Capabilities](https://github.com/SunilAnandatheertha/PXO/wiki/Capabilities)
 * [Cited in](https://github.com/SunilAnandatheertha/PXO/wiki/Cited-in)
 * [Requirements](https://github.com/SunilAnandatheertha/PXO/wiki/Requirements)
+* [Installation instructions](https://github.com/SunilAnandatheertha/PXO/wiki/Installation-instructions)
 * [Using PXO](https://github.com/SunilAnandatheertha/PXO/wiki/Using-PXO)
 * [Licensing](https://github.com/SunilAnandatheertha/PXO/wiki/Licensing)
 * [Sponsorship appeal](https://github.com/SunilAnandatheertha/PXO/wiki/Sponsorship-appeal)
