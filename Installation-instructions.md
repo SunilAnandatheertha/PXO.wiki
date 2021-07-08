@@ -1,9 +1,17 @@
 Currently, no installation is needed for PXO. However, a package manager will be made in future. Follow the below instructions to use all capabilitites of Poly-XTAL Operations
 
-1. Download the codebase
-2. Unzip it
-3. Make the unzipped root folder as present working directory in MATLAB. You could also add its sub-folders to MATLAB path list, if you feel it necessary, but is not required as of now.
-4. PXO should be able to automatically create the necessary folders inside the `pwd` if they dont exist. But, if for some reasons, MATLAB returns errors (which may be due to different versions of MATLAB or even different operating systems, or due to any other factors), then you could create these folders manually and proceed further. In such cases, make sure you have the following folders in the present working directory:
+1. Recent versions of Poly-XTAL Operations are developed and tested on Windows 10 with a Intel(R) Core(TM) i5-4590 CPU @ 3.30GHz, 654-bit operating system, x64-based processor. PXO has not yet been tested on other operating systems. Windows 10 is adviced. If you encounter any errors, please put it forth in as much detail as possible [HERE](https://github.com/SunilAnandatheertha/PXO/discussions/categories/issues-os-and-matlab-version) and choose the right label from the label drop down menu.
+
+2. Since Poly-XTAL Operations is currently MATLAB based, MATLAB should be installed. Poly-XTAL operations is mostly tested on MATLAB 2020a. If you encounter any errors in different MATLAB versions, please put it forth in as much detail as possible [HERE](https://github.com/SunilAnandatheertha/PXO/discussions/categories/issues-os-and-matlab-version) and choose the right label from the label drop down menu.
+
+3. Download the `Poly-XTAL operations` codebase from [HERE](https://github.com/SunilAnandatheertha/PXO) from Code drop down menu or [HERE](https://github.com/SunilAnandatheertha/PXO/releases)
+
+4. Unzip the downloaded compressed folder
+
+5. Make the unzipped root folder as present working directory (`pwd`) in MATLAB. You could also add its sub-folders to MATLAB path list, if you feel it necessary, but is not required as of now anyway.
+
+6. PXO should be able to automatically create the necessary folders inside the `pwd` if they dont exist. But, if for some reasons, MATLAB returns errors (which may be due to different versions of MATLAB or even different operating systems, or due to any other factors), then you could create these folders manually and proceed further. In such cases, make sure you have the following folders in the present working directory:
+
 * simulation parameter folders: `..\PXO_root_folderName\simparameters`
 * ..\PXO_root_folderName\results root folder: `..\PXO_root_folderName\results`
 * ..\PXO_root_folderName\results\graphics folders: 
@@ -30,3 +38,9 @@ Currently, no installation is needed for PXO. However, a package manager will be
 `..\PXO_root_folderName\results\datafiles\graindata\grainboundarye`
 `..\PXO_root_folderName\results\datafiles\graindata\grainelements`
 ```
+
+7. Download mtex from [HERE](https://mtex-toolbox.github.io/download). `mtex-5.7.0.zip` has been tesed and it works, though it does throw many errors quite consitently at some of the high-end application problems. `mtex-5.0.3.zip` must also work, as a few aspects of PXO was tested initially using this mtex version. Download it, unzip the compressed folder, set the `pwd` to the mtex root folder. Install using `startup_mtex` command. Post installation revert to PXO directory.
+
+8. Download `gmsh` from [HERE](http://gmsh.info/#Download). 
+
+9. Download mtex2gmsh from [HERE] and . 
