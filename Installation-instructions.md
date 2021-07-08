@@ -41,6 +41,11 @@ Currently, no installation is needed for PXO. However, a package manager will be
 
 7. Download mtex from [HERE](https://mtex-toolbox.github.io/download). `mtex-5.7.0.zip` has been tesed and it works, though it does throw many errors quite consitently at some of the high-end application problems. `mtex-5.0.3.zip` must also work, as a few aspects of PXO was tested initially using this mtex version. Download it, unzip the compressed folder, set the `pwd` to the mtex root folder. Install using `startup_mtex` command. Post installation revert to PXO directory.
 
-8. Download `gmsh` from [HERE](http://gmsh.info/#Download). 
+8. Download `gmsh` from [HERE](http://gmsh.info/#Download) and install it your computer. 
 
-9. Download mtex2gmsh from [HERE] and . 
+9. Download mtex2gmsh from [HERE](https://github.com/DorianDepriester/MTEX2Gmsh). UNzip the compresewd folder. Change the MATLAB `pwd` to the mtex2gmsh root directory. Install it in MATLAB using `Install_MTEX2Gmsh` command. Post installation revert `pwd` to PXO directory
+
+10. The above steps completely sets up the environment. You probably only need to do it only for the 1st time, depending on what kind of a MATLAB license you are using.
+
+***
+Dont forget to cite Poly-XTAL operations in your reports, presentations and publications. Thank you. Good luck. You can use the relavant discussion page [HERE](https://github.com/SunilAnandatheertha/PXO/discussions) to ask questions, request features, report bugs/errors or anything else.
