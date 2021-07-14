@@ -15,4 +15,7 @@ I have written a laboratory manual for MATLAB and am currently also investing ti
 
 I actively contribute to two open source GitHub software repositories (1) PXO and (2) ABAPYMAT. Both of these are documented with wikis. PXO is short for Poly-Xtal operations and you are in PXO wiki, you are now getting to know it. [ABAPYMAT](https://github.com/SunilAnandatheertha/ABAPYMAT-PXTAL-2D/wiki) is short for ABAQUS-PYTHON-MATLAB. PXO is written primarily in MATLAB to enable the generation, analysis and data export of complex crystalline grain structures presenting spatial gradients of texture information and grain statistics. ABAPYMAT is primarily a collection of Python scripts and MATLAB codes to enable the crystal plasticity based finite element simulation in ABAQUS on complex grain structures, which are parametric by nature.
 
-Besides the technical work, I love to play music on my instruments and spend happy time with my family.
+Besides the technical work, I love to play music on my instruments and spend happy time with my family. Here are some of the links:
+1. [LinkedIn](https://www.linkedin.com/in/sunil-anandatheertha/)
+2. [YouTube channel](https://www.youtube.com/user/sunilanandatheertha): Education, Karnatic classical music and spirituality
+3. [Wordpress blog](https://sunilanandatheertha64502205.wordpress.com/author/aatmavatsarvabhootaanam/)
