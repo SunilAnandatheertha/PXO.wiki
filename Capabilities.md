@@ -1,3 +1,5 @@
+
+
 ### Generating 2-dimensional grains: Grain growth simulation
 1. Study grain growth kinetics
 2. Study the effect of particle distributions
@@ -25,6 +27,7 @@
 # Analysis of 2-dimensional grain structure
 ### Using mtex
 1. All grain structure analysis capabilities of mtex could be expolited.
+
 
 ### Using PXO
 1. Rapid estimation of intercept grain sizes
