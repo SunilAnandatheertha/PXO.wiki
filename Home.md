@@ -7,3 +7,8 @@
 This wiki is the constantly upgraded with documentation. If this is your first time hearing about PXO, I recommend starting with the general information pages provided in the sidebar. **NOTE**: If you are logged into your GitHub account & trying to view this, please switch off the dark mode to clearly view equation images.
 
 Development and all documentations by: [Sunil Anandatheertha](https://sunilanandatheertha.github.io/). I decided the name “Poly-XTAL Operations” to be a very general name which could represent the entirety of the functionalities both present then and thought of to be included in future.
+
+[![forthebadge](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-c.svg)](https://forthebadge.com)
+
+[![forthebadge](https://forthebadge.com/images/badges/open-source.svg)](https://forthebadge.com)
+
