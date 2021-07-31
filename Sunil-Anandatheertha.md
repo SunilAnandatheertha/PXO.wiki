@@ -1,3 +1,7 @@
+[![Sunil's github streak](https://github-readme-streak-stats.herokuapp.com/?user=SunilAnandatheertha&theme=blue-green)](https://github.com/SunilAnandatheertha/github-readme-streak-stats)
+
+
+
 I believe knowledge is that tool in need of the right effort to make things work. It grows from an intense strive to fly higher and dive deeper into the abyss of nature to make the less known as more known, using the tools that we make in this journey.
 
 As a PhD scholar, I contributed to the materials science community through my research findings and open source software. I used a variety of experimental and numerical techniques for research. I am experienced at using EBSD for texture and grain structure data acquisition across nm to mm length scales; neutron transmission for residual stress analysis in laser shock peened aluminium alloys; SEM; EDS for alloy constitution determination; XRD for residual stress calculations, fatigue testing to test residual stress stability, for which I have designed custom stress rigs; optical microscopy for basic grain structure observation; white light interferometry for surface roughness determination and tensile testing for mechancial behaviour characterization. Successfully defended my thesis defence on 21st July 2021.
@@ -19,3 +23,4 @@ Besides the technical work, I love to play music on my instruments and spend hap
 1. [LinkedIn](https://www.linkedin.com/in/sunil-anandatheertha/)
 2. [YouTube channel](https://www.youtube.com/user/sunilanandatheertha): Education, Karnatic classical music and spirituality
 3. [Wordpress blog](https://sunilanandatheertha64502205.wordpress.com/author/aatmavatsarvabhootaanam/)
+
