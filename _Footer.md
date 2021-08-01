@@ -1,1 +1,1 @@
-- by Sunil Anandatheertha
+- Made by, Dr. Sunil Anandatheertha
