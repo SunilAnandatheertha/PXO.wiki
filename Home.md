@@ -8,7 +8,6 @@ This wiki is the constantly upgraded with documentation. If this is your first t
 
 Development and all documentations by: [Sunil Anandatheertha](https://sunilanandatheertha.github.io/). I decided the name “Poly-XTAL Operations” to be a very general name which could represent the entirety of the functionalities both present then and thought of to be included in future.
 
-[![forthebadge](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/made-with-c.svg)](https://forthebadge.com)
-
+[![forthebadge](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://forthebadge.com) [![forthebadge]
 [![forthebadge](https://forthebadge.com/images/badges/open-source.svg)](https://forthebadge.com)
 
