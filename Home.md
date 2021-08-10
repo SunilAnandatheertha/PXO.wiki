@@ -8,5 +8,8 @@ This wiki is the constantly upgraded with documentation. If this is your first t
 
 Development and all documentations by: [Sunil Anandatheertha](https://sunilanandatheertha.github.io/). I decided the name “Poly-XTAL Operations” to be a very general name which could represent the entirety of the functionalities both present then and thought of to be included in future.
 
+***
+Please cite PXO as: Anandatheertha, S., (2021). PXO (Poly-XTAL Operations): MATLAB Codebase to Generate, Analyse and Export Complex 2D Spatio-Temporally Gradient Grain Structures. Journal of Open Source Software, 6(63), 3190, https://doi.org/10.21105/joss.03190
+***
 [![forthebadge](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://forthebadge.com)
 
