@@ -4,13 +4,24 @@
 ***
 2. Set the following properties in `Build___INPUT_PARAMS___Struct().m`
 ```
+% Set the following to define the domain size. i and j correspond to x and y, i.e. horz. and vert. axes respectively.
 Lattice.size.i          = 50;
 Lattice.size.j          = 50;
+
+% Set the total number of states in the simulation domain. This is nothing but the total number of unique orientations in the simulation domain at the first Monte-Carlo time step.
 Lattice.q               = 10;
+
+% Define the slsp parameters
 Lattice.zener.slsp.want_slsp = 1;
-Lattice.zener.slsp.Vol_Frac  = 5.000; % IN PERCENTAGE
+Lattice.zener.slsp.Vol_Frac  = 5.000; % Volume fraction (IN PERCENTAGE)
+
+% Input the total number of Monte-Carlo steps
 MC_Param.Num_MC_Steps     = 10000; 
+
+% Specift which algorithm to use
 MC_Param.MCP__ALGORITHM   = 1;
+
+% Specify "n in every nth Monte-Carlo steps" to write data from the simulation to disk
 MC_Loop.DataOperation.txtwriteint          = 1000;
 ```
 ***
