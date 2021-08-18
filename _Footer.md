@@ -1,1 +1,1 @@
-- Made by, Dr. Sunil Anandatheertha
+- Codes and documentations by Sunil Anandatheertha, PhD
